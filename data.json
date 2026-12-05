@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-05T18:59:18Z",
+  "source": "urnetwork",
+  "kept": null,
+  "stats": {
+    "draws": 3,
+    "kicked": 3,
+    "kept_reused": false,
+    "outcome": "no draw passed this run"
+  },
+  "plan": {
+    "pro_features_enforced": true
+  }
+}
