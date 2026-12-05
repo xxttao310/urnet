@@ -47,7 +47,20 @@ import urllib.error
 from datetime import datetime, timezone
 
 API = "https://api.bringyour.com"
-JWT = os.environ.get("URN_JWT", "")
+
+
+def _clean_jwt(raw):
+    """A hand-pasted secret can arrive with a leading 'URN_JWT=' prefix,
+    surrounding quotes, or stray whitespace/newlines from the copy source —
+    all fatal inside an HTTP header. Strip them; a real JWT is three
+    base64url segments and contains no whitespace at all."""
+    s = (raw or "").strip().strip('"').strip("'")
+    if s.upper().startswith("URN_JWT="):
+        s = s[len("URN_JWT="):]
+    return "".join(s.split())
+
+
+JWT = _clean_jwt(os.environ.get("URN_JWT", ""))
 LOCATION_QUERY = os.environ.get("URN_LOCATION_QUERY", "United States")
 MAX_DRAWS = int(os.environ.get("MAX_DRAWS", "3"))
 MIN_MBPS = float(os.environ.get("MIN_MBPS", "1.0"))
@@ -336,6 +349,9 @@ def main():
     if not DRY_RUN and not JWT:
         print("URN_JWT is not set", file=sys.stderr)
         return 2
+    if not DRY_RUN and JWT.count(".") != 2:
+        print("warn: URN_JWT does not have the 3-segment JWT shape; "
+              "the API will likely refuse it", file=sys.stderr)
     state = load_state()
     stats = {"draws": 0, "kicked": 0, "kept_reused": False, "outcome": ""}
     rows, plan = list_proxies()
