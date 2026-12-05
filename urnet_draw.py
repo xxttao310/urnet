@@ -191,6 +191,58 @@ def http_through_proxy(proxy_url, url, timeout=25, max_bytes=None):
     return body, time.time() - started
 
 
+def curl_through_proxy(proxy_url, url, timeout=30):
+    """GET url through the proxy via the curl binary. Returns
+    (body_bytes, elapsed). Raises RuntimeError on failure."""
+    argv = ["curl", "-sS", "--max-time", str(timeout), "-x", proxy_url, url]
+    started = time.time()
+    rc, out, err = _run_cmd(argv, timeout=timeout + 10)
+    if rc != 0:
+        raise RuntimeError(f"curl rc={rc}: {err.strip()[:160]}")
+    return out.encode(), time.time() - started
+
+
+def curl_speed(proxy_url, url, timeout=40):
+    """Download speed in bytes/sec via curl's own meter."""
+    argv = ["curl", "-sS", "--max-time", str(timeout), "-o", "/dev/null",
+            "-w", "%{speed_download}", "-x", proxy_url, url]
+    rc, out, err = _run_cmd(argv, timeout=timeout + 10)
+    if rc != 0:
+        raise RuntimeError(f"curl rc={rc}: {err.strip()[:160]}")
+    return float(out.strip())
+
+
+def mini_diag(https_url):
+    """Runner-side transport evidence for a proxy no transport could use:
+    DNS, raw TCP connect, and a redacted curl -v trace. Published inside
+    data.json (public), so every line is scrubbed of the proxy credential
+    (the edge host's random subdomain IS the credential -> masked)."""
+    parsed = urllib.parse.urlparse(https_url)
+    host = parsed.hostname or ""
+    port = parsed.port or 7167
+    masked = _mask_host(host)
+    smap = [(https_url, f"<proxy {masked}:{port}>"), (host, masked)]
+    lines = []
+    try:
+        infos = socket.getaddrinfo(host, port, proto=socket.IPPROTO_TCP)
+        lines.append("dns: " + ",".join(sorted({i[4][0] for i in infos})))
+    except Exception as e:
+        lines.append(f"dns FAILED: {e}")
+    t0 = time.time()
+    try:
+        with socket.create_connection((host, port), timeout=15):
+            lines.append(f"tcp: OK {time.time() - t0:.2f}s")
+    except Exception as e:
+        lines.append(f"tcp FAILED {time.time() - t0:.2f}s: {e}")
+    rc, _out, err = _run_cmd(["curl", "-sv", "--max-time", "30", "-x",
+                              https_url, "https://ipinfo.io/json"],
+                             timeout=45)
+    trace = [ls.strip() for ls in err.splitlines()
+             if ls.strip()[:1] in ("*", ">", "<")]
+    lines.append(f"curl rc={rc} trace: " + " | ".join(trace[:18]))
+    return _redact("\n".join(lines), smap)[:2400]
+
+
 def test_proxy(https_url, label):
     """Immediate test of one proxy. Returns a verdict dict:
     {ok, exit_ip, country, isp, org, asn, ipapi_proxy, ipapi_hosting,
@@ -214,12 +266,14 @@ def test_proxy(https_url, label):
     # 1) exit identity through the proxy. A freshly created edge client can
     # take a while to start accepting connections, and one transport form
     # may be dropped while the other works — so try the HTTPS (CONNECT)
-    # target and the plain-HTTP (absolute-form) target, with retries.
+    # target and the plain-HTTP (absolute-form) target, with retries, and
+    # fall back to the curl transport when urllib cannot get through at
+    # all (runs #3/#4: urllib dropped on every draw; transport unknown).
     errs = []
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             body, dt = http_through_proxy(https_url, "https://ipinfo.io/json",
-                                          timeout=25)
+                                          timeout=20)
             info = json.loads(body)
             v["latency_s"] = round(dt, 2)
             v["exit_ip"] = info.get("ip", "")
@@ -227,12 +281,13 @@ def test_proxy(https_url, label):
             v["org"] = info.get("org", "")
             v["city"] = info.get("city", "")
             v["region"] = info.get("region", "")
+            v["transport"] = "urllib"
             break
         except Exception as e:
             errs.append(f"https:{e}")
         try:
             body, dt = http_through_proxy(
-                https_url, "http://ip-api.com/json/", timeout=20)
+                https_url, "http://ip-api.com/json/", timeout=15)
             info = json.loads(body)
             v["latency_s"] = round(dt, 2)
             v["exit_ip"] = info.get("query", "")
@@ -240,14 +295,39 @@ def test_proxy(https_url, label):
             v["org"] = info.get("org", "")
             v["city"] = info.get("city", "")
             v["region"] = info.get("regionName", "")
+            v["transport"] = "urllib"
             break
         except Exception as e:
             errs.append(f"http:{e}")
-        if attempt < 2:
-            time.sleep(20)
+        if attempt < 1:
+            time.sleep(15)
+    if not v.get("exit_ip"):
+        for url, kind in (("https://ipinfo.io/json", "ipinfo"),
+                          ("http://ip-api.com/json/", "ipapi")):
+            try:
+                body, dt = curl_through_proxy(https_url, url, timeout=30)
+                info = json.loads(body)
+                v["latency_s"] = round(dt, 2)
+                if kind == "ipinfo":
+                    v["exit_ip"] = info.get("ip", "")
+                    v["country"] = (info.get("country") or "").upper()
+                    v["org"] = info.get("org", "")
+                    v["city"] = info.get("city", "")
+                    v["region"] = info.get("region", "")
+                else:
+                    v["exit_ip"] = info.get("query", "")
+                    v["country"] = (info.get("countryCode") or "").upper()
+                    v["org"] = info.get("org", "")
+                    v["city"] = info.get("city", "")
+                    v["region"] = info.get("regionName", "")
+                v["transport"] = "curl"
+                break
+            except Exception as e:
+                errs.append(f"curl-{kind}:{e}")
     v["attempts"] = len(errs) + 1
     if not v.get("exit_ip"):
         v["kick_reason"] = "proxy unreachable: " + " | ".join(errs)[:280]
+        v["diag"] = mini_diag(https_url)
         return v
     if not v["exit_ip"]:
         v["kick_reason"] = "no exit IP returned"
@@ -267,15 +347,22 @@ def test_proxy(https_url, label):
     except Exception:
         v["ipapi_proxy"] = None
         v["ipapi_hosting"] = None
-    # 3) speed: 1 MB from Cloudflare through the proxy
+    # 3) speed: 1 MB from Cloudflare through the proxy (urllib, curl fallback)
     try:
         body, dt = http_through_proxy(
             https_url, "https://speed.cloudflare.com/__down?bytes=1000000",
             timeout=30, max_bytes=1_100_000)
         v["mbps"] = round((len(body) * 8) / max(dt, 0.01) / 1_000_000, 2)
     except Exception as e:
-        v["kick_reason"] = f"speed test failed: {e}"
-        return v
+        try:
+            bps = curl_speed(
+                https_url, "https://speed.cloudflare.com/__down?bytes=1000000",
+                timeout=40)
+            v["mbps"] = round(bps * 8 / 1_000_000, 2)
+            v["speed_transport"] = "curl"
+        except Exception:
+            v["kick_reason"] = f"speed test failed: {e}"
+            return v
     # ruler v1
     if v["country"] != "US":
         v["kick_reason"] = f"exit country {v['country'] or '?'} != US"
@@ -513,9 +600,18 @@ def main():
         print("warn: URN_JWT does not have the 3-segment JWT shape; "
               "the API will likely refuse it", file=sys.stderr)
     state = load_state()
-    stats = {"draws": 0, "kicked": 0, "kept_reused": False, "outcome": ""}
+    stats = {"draws": 0, "kicked": 0, "kept_reused": False, "outcome": "",
+             "verdicts": []}
     rows, plan = list_proxies()
     by_id = {r.get("client_id"): r for r in rows}
+
+    def record(v, https_url):
+        """Append a verdict to stats for publication in data.json, scrubbed
+        of the proxy credential (public file)."""
+        host = urllib.parse.urlparse(https_url).hostname or "" if https_url else ""
+        smap = [(https_url or "", "<proxy>"), (host, _mask_host(host))]
+        stats["verdicts"].append(
+            json.loads(_redact(json.dumps(v, ensure_ascii=False), smap)))
 
     # 1) retest the kept proxy first
     kept_id = state.get("kept_client_id")
@@ -523,6 +619,7 @@ def main():
         https_url, socks_url = proxy_urls(by_id[kept_id])
         v = test_proxy(https_url, "kept")
         print("kept retest:", json.dumps(v, ensure_ascii=False))
+        record(v, https_url)
         if v["ok"]:
             kept = dict(state.get("kept", {}))
             kept.update({"client_id": kept_id,
@@ -576,6 +673,16 @@ def main():
             time.sleep(30)
         v = test_proxy(https_url, f"draw {attempt}")
         print("verdict:", json.dumps(v, ensure_ascii=False))
+        if (not v["ok"] and not DRY_RUN
+                and v.get("kick_reason", "").startswith("proxy unreachable")):
+            # activation lag is still a live hypothesis: give this same
+            # client one more chance after a longer settle before
+            # releasing it
+            print(f"draw {attempt}: unreachable — settle 60s, retest once")
+            time.sleep(60)
+            v = test_proxy(https_url, f"draw {attempt} retest")
+            print("verdict:", json.dumps(v, ensure_ascii=False))
+        record(v, https_url)
         if v["ok"]:
             kept = {"client_id": client_id, "exit_ip": v["exit_ip"],
                     "city": v.get("city", ""), "region": v.get("region", ""),
