@@ -207,19 +207,43 @@ def test_proxy(https_url, label):
     if not https_url:
         v["kick_reason"] = "no https_proxy_url issued"
         return v
-    # 1) exit identity through the proxy
-    try:
-        body, dt = http_through_proxy(https_url, "https://ipinfo.io/json",
-                                      timeout=25)
-        info = json.loads(body)
-        v["latency_s"] = round(dt, 2)
-        v["exit_ip"] = info.get("ip", "")
-        v["country"] = (info.get("country") or "").upper()
-        v["org"] = info.get("org", "")
-        v["city"] = info.get("city", "")
-        v["region"] = info.get("region", "")
-    except Exception as e:
-        v["kick_reason"] = f"proxy unreachable: {e}"
+    # 1) exit identity through the proxy. A freshly created edge client can
+    # take a while to start accepting connections, and one transport form
+    # may be dropped while the other works — so try the HTTPS (CONNECT)
+    # target and the plain-HTTP (absolute-form) target, with retries.
+    errs = []
+    for attempt in range(3):
+        try:
+            body, dt = http_through_proxy(https_url, "https://ipinfo.io/json",
+                                          timeout=25)
+            info = json.loads(body)
+            v["latency_s"] = round(dt, 2)
+            v["exit_ip"] = info.get("ip", "")
+            v["country"] = (info.get("country") or "").upper()
+            v["org"] = info.get("org", "")
+            v["city"] = info.get("city", "")
+            v["region"] = info.get("region", "")
+            break
+        except Exception as e:
+            errs.append(f"https:{e}")
+        try:
+            body, dt = http_through_proxy(
+                https_url, "http://ip-api.com/json/", timeout=20)
+            info = json.loads(body)
+            v["latency_s"] = round(dt, 2)
+            v["exit_ip"] = info.get("query", "")
+            v["country"] = (info.get("countryCode") or "").upper()
+            v["org"] = info.get("org", "")
+            v["city"] = info.get("city", "")
+            v["region"] = info.get("regionName", "")
+            break
+        except Exception as e:
+            errs.append(f"http:{e}")
+        if attempt < 2:
+            time.sleep(20)
+    v["attempts"] = len(errs) + 1
+    if not v.get("exit_ip"):
+        v["kick_reason"] = "proxy unreachable: " + " | ".join(errs)[:280]
         return v
     if not v["exit_ip"]:
         v["kick_reason"] = "no exit IP returned"
@@ -409,7 +433,11 @@ def main():
             time.sleep(10)
             continue
         print(f"draw {attempt}: client {client_id}")
-        time.sleep(3)  # let the exit settle before the immediate test
+        if not DRY_RUN:
+            # a fresh edge client needs activation time before its edge
+            # host accepts connections (run #3: all 3 instant tests were
+            # dropped by the remote end)
+            time.sleep(30)
         v = test_proxy(https_url, f"draw {attempt}")
         print("verdict:", json.dumps(v, ensure_ascii=False))
         if v["ok"]:
