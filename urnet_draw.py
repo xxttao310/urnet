@@ -40,8 +40,11 @@ Env:
 
 import json
 import os
+import socket
+import subprocess
 import sys
 import time
+import urllib.parse
 import urllib.request
 import urllib.error
 from datetime import datetime, timezone
@@ -73,6 +76,7 @@ OUT_TXT = os.environ.get("OUT_TXT", "urnet.txt")
 # the account's daily 30 GiB.
 OUT_FULL = os.environ.get("OUT_FULL", "")
 DRY_RUN = os.environ.get("DRY_RUN", "") == "1"
+DIAG = os.environ.get("DIAG", "") == "1"
 
 USER_AGENT = "urnet-draw/1.0 (gate-pattern)"
 
@@ -369,10 +373,142 @@ def publish(kept, stats, plan, full=None):
             f.write("\n".join(flines) + "\n")
 
 
+# ---------------------------------------------------------------- diag mode
+def _mask_host(host):
+    parts = (host or "").split(".")
+    if len(parts) > 2:
+        parts[0] = "***"
+    return ".".join(parts)
+
+
+def _redact(text, secrets_map):
+    for raw, masked in secrets_map:
+        if raw:
+            text = text.replace(raw, masked)
+    return text
+
+
+def _run_cmd(argv, timeout=60):
+    try:
+        p = subprocess.run(argv, capture_output=True, text=True,
+                           timeout=timeout)
+        return p.returncode, p.stdout, p.stderr
+    except Exception as e:
+        return -1, "", f"<exec failed: {e}>"
+
+
+def _curl_diag(https_url, url, secrets_map, extra=None, timeout=40):
+    argv = ["curl", "-sv", "--max-time", str(timeout), "-x", https_url]
+    if extra:
+        argv += extra
+    argv.append(url)
+    rc, out, err = _run_cmd(argv, timeout=timeout + 15)
+    body = out.strip()
+    if len(body) > 600:
+        body = body[:600] + "...<truncated>"
+    print(f"$ curl -x <proxy> {url}")
+    print(f"  rc={rc} body: {_redact(body, secrets_map)}")
+    print("  trace:")
+    shown = 0
+    for line in err.splitlines():
+        ls = line.strip()
+        if ls[:1] in ("*", ">", "<") and shown < 45:
+            print("   ", _redact(ls, secrets_map))
+            shown += 1
+
+
+def _urllib_diag(https_url):
+    try:
+        body, dt = http_through_proxy(https_url, "https://ipinfo.io/json",
+                                      timeout=25)
+        info = json.loads(body)
+        print(f"urllib ipinfo: OK in {dt:.2f}s ip={info.get('ip')} "
+              f"country={info.get('country')} org={info.get('org')}")
+    except Exception as e:
+        print(f"urllib ipinfo: FAILED: {e}")
+
+
+def run_diag():
+    print(f"=== urnet diag {now_iso()} ===")
+    rc, out, _ = _run_cmd(["curl", "--version"], timeout=15)
+    print("curl:", (out.splitlines() or ["?"])[0])
+    state = load_state()
+    rows, plan = list_proxies()
+    print(f"proxies at start: {len(rows)} (strays released first)")
+    for row in rows:
+        release(row.get("client_id"))
+    location_id = find_us_location_id(state)
+    client_id, https_url, socks_url = create_proxy(location_id)
+    print(f"drawn client: {client_id}")
+    if not https_url:
+        print("diag: no https_proxy_url issued; aborting")
+        release(client_id)
+        print("=== diag end ===")
+        return 0
+    parsed = urllib.parse.urlparse(https_url)
+    host = parsed.hostname or ""
+    port = parsed.port or 7167
+    masked = _mask_host(host)
+    secrets_map = [(https_url, f"<proxy {masked}:{port}>"),
+                   (socks_url or "", "<socks-url>"), (host, masked)]
+    print(f"edge endpoint: {masked}:{port}")
+    # DNS
+    try:
+        infos = socket.getaddrinfo(host, port, proto=socket.IPPROTO_TCP)
+        ips = sorted({i[4][0] for i in infos})
+        print(f"DNS: resolves to {ips}")
+    except Exception as e:
+        print(f"DNS: FAILED: {e}")
+    # raw TCP connect
+    t0 = time.time()
+    try:
+        with socket.create_connection((host, port), timeout=15) as s:
+            print(f"TCP connect: OK in {time.time() - t0:.2f}s "
+                  f"peer={s.getpeername()}")
+            # raw CONNECT probe (plain TCP first, before any TLS)
+            try:
+                s.sendall(b"CONNECT ipinfo.io:443 HTTP/1.1\r\n"
+                          b"Host: ipinfo.io:443\r\n\r\n")
+                s.settimeout(15)
+                resp = s.recv(300).decode("utf-8", "replace")
+                print("raw CONNECT first bytes:",
+                      _redact(repr(resp[:200]), secrets_map))
+            except Exception as e:
+                print(f"raw CONNECT probe: FAILED: {e}")
+    except Exception as e:
+        print(f"TCP connect: FAILED after {time.time() - t0:.2f}s: {e}")
+    if not DRY_RUN:
+        print("sleeping 30s (activation wait)")
+        time.sleep(30)
+    print("--- round 1 ---")
+    _curl_diag(https_url, "https://ipinfo.io/json", secrets_map)
+    _curl_diag(https_url, "http://ip-api.com/json/", secrets_map)
+    _curl_diag(https_url, "https://speed.cloudflare.com/__down?bytes=1000000",
+               secrets_map,
+               extra=["-o", "/dev/null",
+                      "-w", "http=%{http_code} bytes=%{size_download} "
+                            "speed_Bps=%{speed_download} "
+                            "time=%{time_total}\n"],
+               timeout=45)
+    _urllib_diag(https_url)
+    if not DRY_RUN:
+        print("sleeping 60s before round 2")
+        time.sleep(60)
+    print("--- round 2 ---")
+    _curl_diag(https_url, "https://ipinfo.io/json", secrets_map)
+    _urllib_diag(https_url)
+    release(client_id)
+    print("client released")
+    print("=== diag end ===")
+    return 0
+
+
 def main():
     if not DRY_RUN and not JWT:
         print("URN_JWT is not set", file=sys.stderr)
         return 2
+    if DIAG:
+        return run_diag()
     if not DRY_RUN and JWT.count(".") != 2:
         print("warn: URN_JWT does not have the 3-segment JWT shape; "
               "the API will likely refuse it", file=sys.stderr)
