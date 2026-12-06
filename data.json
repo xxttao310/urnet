@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-06T07:28:25Z",
+  "generated_at": "2026-12-06T20:29:16Z",
   "source": "urnetwork",
   "kept": {
-    "client_id": "01a24a40-508b-a4b5-e37c-4f234b5bd023",
-    "exit_ip": "68.164.13.228",
-    "city": "Los Angeles",
-    "region": "California",
-    "isp": "ppflight digital LLC",
-    "org": "AS402898 ppflight digital LLC",
-    "mbps": 13.53,
-    "latency_s": 0.63,
+    "client_id": "01a24d0b-31a7-6c9d-89ad-cd156d68926b",
+    "exit_ip": "185.126.158.112",
+    "city": "Dallas",
+    "region": "Texas",
+    "isp": "Cloudnium LLC",
+    "org": "AS25846 Cloudnium LLC",
+    "mbps": 7.24,
+    "latency_s": 0.99,
     "soft_flags": [
-      "ipapi_proxy"
+      "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-06T07:28:25Z"
+    "last_verified_at": "2026-12-06T20:29:16Z"
   },
   "stats": {
     "draws": 2,
@@ -22,11 +22,11 @@
     "outcome": "draw 2 passed",
     "verdicts": [
       {
-        "label": "draw 1 retest",
+        "label": "kept",
         "ok": false,
         "kick_reason": "proxy unreachable: https:<urlopen error Remote end closed connection without response> | http:<urlopen error Remote end closed connection without response> | https:<urlopen error Remote end closed connection without response> | http:<urlopen error Remote end closed connection without response>",
         "soft_flags": [],
-        "latency_s": 0.45,
+        "latency_s": 1.64,
         "exit_ip": "",
         "country": "",
         "org": "",
@@ -34,28 +34,43 @@
         "region": "",
         "transport": "curl",
         "attempts": 5,
-        "diag": "dns: 2001:470:99:5870:e643:4bff:fe89:2bca,65.49.70.82\ntcp: OK 0.03s\ncurl rc=0 trace: * Host ***.by-us-fmt-5-edge-4.bringyour.com:7161 was resolved. | * IPv6: 2001:470:99:5870:e643:4bff:fe89:2bca | * IPv4: 65.49.70.82 | *   Trying [2001:470:99:5870:e643:4bff:fe89:2bca]:7161... | * Immediate connect fail for 2001:470:99:5870:e643:4bff:fe89:2bca: Network is unreachable | *   Trying 65.49.70.82:7161... | * ALPN: curl offers http/1.1 | * TLSv1.3 (OUT), TLS handshake, Client hello (1): | * SSL Trust Anchors: | *   CAfile: /etc/ssl/certs/ca-certificates.crt | *   CApath: /etc/ssl/certs | * TLSv1.3 (IN), TLS handshake, Server hello (2): | * TLSv1.3 (IN), TLS change cipher, Change cipher spec (1): | * TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8): | * TLSv1.3 (IN), TLS handshake, Certificate (11): | * TLSv1.3 (IN), TLS handshake, CERT verify (15): | * TLSv1.3 (IN), TLS handshake, Finished (20): | * TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):"
+        "diag": "dns: 2001:470:99:5870:e643:4bff:fe89:2bca,65.49.70.82\ntcp: OK 0.06s\ncurl rc=0 trace: * Host ***.by-us-fmt-5-edge-4.bringyour.com:7119 was resolved. | * IPv6: 2001:470:99:5870:e643:4bff:fe89:2bca | * IPv4: 65.49.70.82 | *   Trying [2001:470:99:5870:e643:4bff:fe89:2bca]:7119... | * Immediate connect fail for 2001:470:99:5870:e643:4bff:fe89:2bca: Network is unreachable | *   Trying 65.49.70.82:7119... | * ALPN: curl offers http/1.1 | * TLSv1.3 (OUT), TLS handshake, Client hello (1): | * SSL Trust Anchors: | *   CAfile: /etc/ssl/certs/ca-certificates.crt | *   CApath: /etc/ssl/certs | * TLSv1.3 (IN), TLS handshake, Server hello (2): | * TLSv1.3 (IN), TLS change cipher, Change cipher spec (1): | * TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8): | * TLSv1.3 (IN), TLS handshake, Certificate (11): | * TLSv1.3 (IN), TLS handshake, CERT verify (15): | * TLSv1.3 (IN), TLS handshake, Finished (20): | * TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):"
+      },
+      {
+        "label": "draw 1 retest",
+        "ok": false,
+        "kick_reason": "proxy unreachable: https:<urlopen error Remote end closed connection without response> | http:<urlopen error Remote end closed connection without response> | https:<urlopen error Remote end closed connection without response> | http:<urlopen error Remote end closed connection without response>",
+        "soft_flags": [],
+        "latency_s": 0.66,
+        "exit_ip": "",
+        "country": "",
+        "org": "",
+        "city": "",
+        "region": "",
+        "transport": "curl",
+        "attempts": 5,
+        "diag": "dns: 2001:470:99:5880:e643:4bff:fe94:e380,65.49.70.84\ntcp: OK 0.06s\ncurl rc=0 trace: * Host ***.by-us-fmt-5-edge-3.bringyour.com:7131 was resolved. | * IPv6: 2001:470:99:5880:e643:4bff:fe94:e380 | * IPv4: 65.49.70.84 | *   Trying [2001:470:99:5880:e643:4bff:fe94:e380]:7131... | * Immediate connect fail for 2001:470:99:5880:e643:4bff:fe94:e380: Network is unreachable | *   Trying 65.49.70.84:7131... | * ALPN: curl offers http/1.1 | * TLSv1.3 (OUT), TLS handshake, Client hello (1): | * SSL Trust Anchors: | *   CAfile: /etc/ssl/certs/ca-certificates.crt | *   CApath: /etc/ssl/certs | * TLSv1.3 (IN), TLS handshake, Server hello (2): | * TLSv1.3 (IN), TLS change cipher, Change cipher spec (1): | * TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8): | * TLSv1.3 (IN), TLS handshake, Certificate (11): | * TLSv1.3 (IN), TLS handshake, CERT verify (15): | * TLSv1.3 (IN), TLS handshake, Finished (20): | * TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):"
       },
       {
         "label": "draw 2",
         "ok": true,
         "kick_reason": "",
         "soft_flags": [
-          "ipapi_proxy"
+          "ipapi_hosting"
         ],
-        "latency_s": 0.63,
-        "exit_ip": "68.164.13.228",
+        "latency_s": 0.99,
+        "exit_ip": "185.126.158.112",
         "country": "US",
-        "org": "AS402898 ppflight digital LLC",
-        "city": "Los Angeles",
-        "region": "California",
+        "org": "AS25846 Cloudnium LLC",
+        "city": "Dallas",
+        "region": "Texas",
         "transport": "curl",
         "attempts": 5,
-        "isp": "ppflight digital LLC",
-        "asn": "AS402898 ppflight digital LLC",
-        "ipapi_proxy": true,
-        "ipapi_hosting": false,
-        "mbps": 13.53,
+        "isp": "Cloudnium LLC",
+        "asn": "AS25846 Cloudnium LLC",
+        "ipapi_proxy": false,
+        "ipapi_hosting": true,
+        "mbps": 7.24,
         "speed_transport": "curl"
       }
     ]

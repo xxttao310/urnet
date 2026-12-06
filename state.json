@@ -1,18 +1,18 @@
 {
   "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
-  "kept_client_id": "01a24a40-508b-a4b5-e37c-4f234b5bd023",
+  "kept_client_id": "01a24d0b-31a7-6c9d-89ad-cd156d68926b",
   "kept": {
-    "client_id": "01a24a40-508b-a4b5-e37c-4f234b5bd023",
-    "exit_ip": "68.164.13.228",
-    "city": "Los Angeles",
-    "region": "California",
-    "isp": "ppflight digital LLC",
-    "org": "AS402898 ppflight digital LLC",
-    "mbps": 13.53,
-    "latency_s": 0.63,
+    "client_id": "01a24d0b-31a7-6c9d-89ad-cd156d68926b",
+    "exit_ip": "185.126.158.112",
+    "city": "Dallas",
+    "region": "Texas",
+    "isp": "Cloudnium LLC",
+    "org": "AS25846 Cloudnium LLC",
+    "mbps": 7.24,
+    "latency_s": 0.99,
     "soft_flags": [
-      "ipapi_proxy"
+      "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-06T07:28:25Z"
+    "last_verified_at": "2026-12-06T20:29:16Z"
   }
 }
