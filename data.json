@@ -1,12 +1,64 @@
 {
-  "generated_at": "2026-12-05T19:08:39Z",
+  "generated_at": "2026-12-06T07:28:25Z",
   "source": "urnetwork",
-  "kept": null,
+  "kept": {
+    "client_id": "01a24a40-508b-a4b5-e37c-4f234b5bd023",
+    "exit_ip": "68.164.13.228",
+    "city": "Los Angeles",
+    "region": "California",
+    "isp": "ppflight digital LLC",
+    "org": "AS402898 ppflight digital LLC",
+    "mbps": 13.53,
+    "latency_s": 0.63,
+    "soft_flags": [
+      "ipapi_proxy"
+    ],
+    "last_verified_at": "2026-12-06T07:28:25Z"
+  },
   "stats": {
-    "draws": 3,
-    "kicked": 3,
+    "draws": 2,
+    "kicked": 1,
     "kept_reused": false,
-    "outcome": "no draw passed this run"
+    "outcome": "draw 2 passed",
+    "verdicts": [
+      {
+        "label": "draw 1 retest",
+        "ok": false,
+        "kick_reason": "proxy unreachable: https:<urlopen error Remote end closed connection without response> | http:<urlopen error Remote end closed connection without response> | https:<urlopen error Remote end closed connection without response> | http:<urlopen error Remote end closed connection without response>",
+        "soft_flags": [],
+        "latency_s": 0.45,
+        "exit_ip": "",
+        "country": "",
+        "org": "",
+        "city": "",
+        "region": "",
+        "transport": "curl",
+        "attempts": 5,
+        "diag": "dns: 2001:470:99:5870:e643:4bff:fe89:2bca,65.49.70.82\ntcp: OK 0.03s\ncurl rc=0 trace: * Host ***.by-us-fmt-5-edge-4.bringyour.com:7161 was resolved. | * IPv6: 2001:470:99:5870:e643:4bff:fe89:2bca | * IPv4: 65.49.70.82 | *   Trying [2001:470:99:5870:e643:4bff:fe89:2bca]:7161... | * Immediate connect fail for 2001:470:99:5870:e643:4bff:fe89:2bca: Network is unreachable | *   Trying 65.49.70.82:7161... | * ALPN: curl offers http/1.1 | * TLSv1.3 (OUT), TLS handshake, Client hello (1): | * SSL Trust Anchors: | *   CAfile: /etc/ssl/certs/ca-certificates.crt | *   CApath: /etc/ssl/certs | * TLSv1.3 (IN), TLS handshake, Server hello (2): | * TLSv1.3 (IN), TLS change cipher, Change cipher spec (1): | * TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8): | * TLSv1.3 (IN), TLS handshake, Certificate (11): | * TLSv1.3 (IN), TLS handshake, CERT verify (15): | * TLSv1.3 (IN), TLS handshake, Finished (20): | * TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):"
+      },
+      {
+        "label": "draw 2",
+        "ok": true,
+        "kick_reason": "",
+        "soft_flags": [
+          "ipapi_proxy"
+        ],
+        "latency_s": 0.63,
+        "exit_ip": "68.164.13.228",
+        "country": "US",
+        "org": "AS402898 ppflight digital LLC",
+        "city": "Los Angeles",
+        "region": "California",
+        "transport": "curl",
+        "attempts": 5,
+        "isp": "ppflight digital LLC",
+        "asn": "AS402898 ppflight digital LLC",
+        "ipapi_proxy": true,
+        "ipapi_hosting": false,
+        "mbps": 13.53,
+        "speed_transport": "curl"
+      }
+    ]
   },
   "plan": {
     "pro_features_enforced": true
