@@ -1,3 +1,1 @@
-# URnetwork US residential — kept node (2026-12-06T20:29:16Z)
-# exit 185.126.158.112 Dallas Texas — Cloudnium LLC — 7.24 Mbps
-# full proxy URLs: latest Actions artifact (login required)
+# no passing node this run (2026-12-07T08:03:25Z)
