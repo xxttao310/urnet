@@ -1,3 +1,18 @@
 {
-  "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c"
+  "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
+  "kept_client_id": "01a2535c-b0b1-8f0d-5c7a-269dfa926034",
+  "kept": {
+    "client_id": "01a2535c-b0b1-8f0d-5c7a-269dfa926034",
+    "exit_ip": "23.246.184.33",
+    "city": "New York City",
+    "region": "New York",
+    "isp": "GoCodeIT Inc",
+    "org": "AS835 GoCodeIT Inc",
+    "mbps": 7.15,
+    "latency_s": 0.81,
+    "soft_flags": [
+      "ipapi_proxy"
+    ],
+    "last_verified_at": "2026-12-08T01:56:00Z"
+  }
 }
