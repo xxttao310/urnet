@@ -1,47 +1,57 @@
 {
-  "generated_at": "2026-12-08T01:56:00Z",
+  "generated_at": "2026-12-08T18:19:53Z",
   "source": "urnetwork",
-  "kept": {
-    "client_id": "01a2535c-b0b1-8f0d-5c7a-269dfa926034",
-    "exit_ip": "23.246.184.33",
-    "city": "New York City",
-    "region": "New York",
-    "isp": "GoCodeIT Inc",
-    "org": "AS835 GoCodeIT Inc",
-    "mbps": 7.15,
-    "latency_s": 0.81,
-    "soft_flags": [
-      "ipapi_proxy"
-    ],
-    "last_verified_at": "2026-12-08T01:56:00Z"
-  },
+  "kept": null,
   "stats": {
-    "draws": 1,
-    "kicked": 0,
+    "draws": 3,
+    "kicked": 3,
     "kept_reused": false,
-    "outcome": "draw 1 passed",
+    "outcome": "no draw passed this run",
     "verdicts": [
       {
-        "label": "draw 1",
-        "ok": true,
-        "kick_reason": "",
-        "soft_flags": [
-          "ipapi_proxy"
-        ],
-        "latency_s": 0.81,
-        "exit_ip": "23.246.184.33",
-        "country": "US",
-        "org": "AS835 GoCodeIT Inc",
-        "city": "New York City",
-        "region": "New York",
+        "label": "draw 1 retest",
+        "ok": false,
+        "kick_reason": "proxy unreachable: https:<urlopen error Remote end closed connection without response> | http:<urlopen error Remote end closed connection without response> | https:<urlopen error Remote end closed connection without response> | http:<urlopen error Remote end closed connection without response>",
+        "soft_flags": [],
+        "latency_s": 0.49,
+        "exit_ip": "",
+        "country": "",
+        "org": "",
+        "city": "",
+        "region": "",
         "transport": "curl",
         "attempts": 5,
-        "isp": "GoCodeIT Inc",
-        "asn": "AS835 GoCodeIT Inc",
-        "ipapi_proxy": true,
-        "ipapi_hosting": false,
-        "mbps": 7.15,
-        "speed_transport": "curl"
+        "diag": "dns: 65.49.70.71\ntcp: OK 0.02s\ncurl rc=0 trace: * Host ***.by-us-fmt-5-edge-0.bringyour.com:7149 was resolved. | * IPv6: (none) | * IPv4: 65.49.70.71 | *   Trying 65.49.70.71:7149... | * ALPN: curl offers http/1.1 | * TLSv1.3 (OUT), TLS handshake, Client hello (1): | * SSL Trust Anchors: | *   CAfile: /etc/ssl/certs/ca-certificates.crt | *   CApath: /etc/ssl/certs | * TLSv1.3 (IN), TLS handshake, Server hello (2): | * TLSv1.3 (IN), TLS change cipher, Change cipher spec (1): | * TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8): | * TLSv1.3 (IN), TLS handshake, Certificate (11): | * TLSv1.3 (IN), TLS handshake, CERT verify (15): | * TLSv1.3 (IN), TLS handshake, Finished (20): | * TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1): | * TLSv1.3 (OUT), TLS handshake, Finished (20): | * SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256 / X25519MLKEM768 / id-ecPublicKey"
+      },
+      {
+        "label": "draw 2 retest",
+        "ok": false,
+        "kick_reason": "proxy unreachable: https:<urlopen error Remote end closed connection without response> | http:<urlopen error Remote end closed connection without response> | https:<urlopen error Remote end closed connection without response> | http:<urlopen error Remote end closed connection without response>",
+        "soft_flags": [],
+        "latency_s": 0.42,
+        "exit_ip": "",
+        "country": "",
+        "org": "",
+        "city": "",
+        "region": "",
+        "transport": "curl",
+        "attempts": 5,
+        "diag": "dns: 2001:470:535:5a50:266e:96ff:feb4:2a32,72.52.72.195\ntcp: OK 0.02s\ncurl rc=0 trace: * Host ***.by-us-fmt-5-edge-7.bringyour.com:7143 was resolved. | * IPv6: 2001:470:535:5a50:266e:96ff:feb4:2a32 | * IPv4: 72.52.72.195 | *   Trying [2001:470:535:5a50:266e:96ff:feb4:2a32]:7143... | * Immediate connect fail for 2001:470:535:5a50:266e:96ff:feb4:2a32: Network is unreachable | *   Trying 72.52.72.195:7143... | * ALPN: curl offers http/1.1 | * TLSv1.3 (OUT), TLS handshake, Client hello (1): | * SSL Trust Anchors: | *   CAfile: /etc/ssl/certs/ca-certificates.crt | *   CApath: /etc/ssl/certs | * TLSv1.3 (IN), TLS handshake, Server hello (2): | * TLSv1.3 (IN), TLS change cipher, Change cipher spec (1): | * TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8): | * TLSv1.3 (IN), TLS handshake, Certificate (11): | * TLSv1.3 (IN), TLS handshake, CERT verify (15): | * TLSv1.3 (IN), TLS handshake, Finished (20): | * TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):"
+      },
+      {
+        "label": "draw 3 retest",
+        "ok": false,
+        "kick_reason": "proxy unreachable: https:<urlopen error Remote end closed connection without response> | http:<urlopen error Remote end closed connection without response> | https:<urlopen error Remote end closed connection without response> | http:<urlopen error Remote end closed connection without response>",
+        "soft_flags": [],
+        "latency_s": 0.4,
+        "exit_ip": "",
+        "country": "",
+        "org": "",
+        "city": "",
+        "region": "",
+        "transport": "curl",
+        "attempts": 5,
+        "diag": "dns: 65.49.70.70\ntcp: OK 0.02s\ncurl rc=0 trace: * Host ***.by-us-fmt-5-edge-1.bringyour.com:7137 was resolved. | * IPv6: (none) | * IPv4: 65.49.70.70 | *   Trying 65.49.70.70:7137... | * ALPN: curl offers http/1.1 | * TLSv1.3 (OUT), TLS handshake, Client hello (1): | * SSL Trust Anchors: | *   CAfile: /etc/ssl/certs/ca-certificates.crt | *   CApath: /etc/ssl/certs | * TLSv1.3 (IN), TLS handshake, Server hello (2): | * TLSv1.3 (IN), TLS change cipher, Change cipher spec (1): | * TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8): | * TLSv1.3 (IN), TLS handshake, Certificate (11): | * TLSv1.3 (IN), TLS handshake, CERT verify (15): | * TLSv1.3 (IN), TLS handshake, Finished (20): | * TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1): | * TLSv1.3 (OUT), TLS handshake, Finished (20): | * SSL connection using TLSv1.3 / TLS_AES_128_GCM_SHA256 / X25519MLKEM768 / id-ecPublicKey"
       }
     ]
   },
