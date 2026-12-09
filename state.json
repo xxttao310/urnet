@@ -1,3 +1,16 @@
 {
-  "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c"
+  "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
+  "kept_client_id": "01a258e6-50f3-88b4-c8e2-87550be4f5be",
+  "kept": {
+    "client_id": "01a258e6-50f3-88b4-c8e2-87550be4f5be",
+    "exit_ip": "172.56.196.244",
+    "city": "Boston",
+    "region": "Massachusetts",
+    "isp": "T-Mobile USA, Inc.",
+    "org": "AS21928 T-Mobile USA, Inc.",
+    "mbps": 5.48,
+    "latency_s": 1.69,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-09T03:44:30Z"
+  }
 }
