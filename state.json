@@ -3,14 +3,16 @@
   "kept_client_id": "01a25c92-5e64-bd26-afd8-ba690c513f6b",
   "kept": {
     "client_id": "01a25c92-5e64-bd26-afd8-ba690c513f6b",
-    "exit_ip": "64.204.234.70",
-    "city": "Seattle",
-    "region": "Washington",
-    "isp": "Atlas Networks Corporation",
-    "org": "AS21743 Atlas Networks Corporation",
-    "mbps": 10.18,
-    "latency_s": 1.12,
-    "soft_flags": [],
-    "last_verified_at": "2026-12-09T20:51:13Z"
+    "exit_ip": "198.200.42.58",
+    "city": "San Jose",
+    "region": "California",
+    "isp": "PEG TECH INC",
+    "org": "AS54600 PEG TECH INC",
+    "mbps": 9.15,
+    "latency_s": 1.09,
+    "soft_flags": [
+      "ipapi_proxy"
+    ],
+    "last_verified_at": "2026-12-10T14:24:00Z"
   }
 }
