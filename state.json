@@ -1,18 +1,18 @@
 {
   "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
-  "kept_client_id": "01a25c92-5e64-bd26-afd8-ba690c513f6b",
+  "kept_client_id": "01a26461-0952-3d06-33c7-1c4a69f2c032",
   "kept": {
-    "client_id": "01a25c92-5e64-bd26-afd8-ba690c513f6b",
-    "exit_ip": "198.200.42.58",
-    "city": "San Jose",
-    "region": "California",
-    "isp": "PEG TECH INC",
-    "org": "AS54600 PEG TECH INC",
-    "mbps": 9.15,
-    "latency_s": 1.09,
+    "client_id": "01a26461-0952-3d06-33c7-1c4a69f2c032",
+    "exit_ip": "173.255.192.164",
+    "city": "Richardson",
+    "region": "Texas",
+    "isp": "Akamai Technologies, Inc.",
+    "org": "AS63949 Akamai Connected Cloud",
+    "mbps": 1.57,
+    "latency_s": 0.76,
     "soft_flags": [
-      "ipapi_proxy"
+      "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-10T14:24:00Z"
+    "last_verified_at": "2026-12-11T09:14:22Z"
   }
 }
