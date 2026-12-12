@@ -1,3 +1,3 @@
-# URnetwork US residential — kept node (2026-12-11T09:14:22Z)
-# exit 173.255.192.164 Richardson Texas — Akamai Technologies, Inc. — 1.57 Mbps
+# URnetwork US residential — kept node (2026-12-12T05:50:58Z)
+# exit 66.117.134.239 Seattle Washington — Atlas Networks Corporation — 2.08 Mbps
 # full proxy URLs: latest Actions artifact (login required)
