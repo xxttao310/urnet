@@ -1,16 +1,3 @@
 {
-  "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
-  "kept_client_id": "01a268cd-091a-3ed5-88b3-54b9a35a0b3c",
-  "kept": {
-    "client_id": "01a268cd-091a-3ed5-88b3-54b9a35a0b3c",
-    "exit_ip": "66.117.134.239",
-    "city": "Seattle",
-    "region": "Washington",
-    "isp": "Atlas Networks Corporation",
-    "org": "AS21743 Atlas Networks Corporation",
-    "mbps": 2.08,
-    "latency_s": 11.21,
-    "soft_flags": [],
-    "last_verified_at": "2026-12-12T05:50:58Z"
-  }
+  "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c"
 }
