@@ -1,1 +1,3 @@
-# no passing node this run (2026-12-12T22:06:33Z)
+# URnetwork US residential — kept node (2026-12-13T13:22:41Z)
+# exit 163.192.27.60 San Jose California — Oracle Corporation — 1.1 Mbps
+# full proxy URLs: latest Actions artifact (login required)

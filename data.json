@@ -1,58 +1,33 @@
 {
-  "generated_at": "2026-12-12T22:06:33Z",
+  "generated_at": "2026-12-13T13:22:41Z",
   "source": "urnetwork",
-  "kept": null,
+  "kept": {
+    "client_id": "01a26f91-0b01-bed6-d1ff-1ac97f38ab75",
+    "exit_ip": "163.192.27.60",
+    "city": "San Jose",
+    "region": "California",
+    "isp": "Oracle Corporation",
+    "org": "AS31898 Oracle Corporation",
+    "mbps": 1.1,
+    "latency_s": 1.96,
+    "soft_flags": [
+      "ipapi_hosting"
+    ],
+    "last_verified_at": "2026-12-13T13:22:41Z"
+  },
   "stats": {
-    "draws": 3,
-    "kicked": 3,
+    "draws": 2,
+    "kicked": 1,
     "kept_reused": false,
-    "outcome": "no draw passed this run",
+    "outcome": "draw 2 passed",
     "verdicts": [
-      {
-        "label": "kept",
-        "ok": false,
-        "kick_reason": "speed test failed: <urlopen error Remote end closed connection without response>",
-        "soft_flags": [],
-        "latency_s": 1.12,
-        "exit_ip": "165.140.26.165",
-        "country": "US",
-        "org": "AS21743 Atlas Networks Corporation",
-        "city": "Seattle",
-        "region": "Washington",
-        "transport": "curl",
-        "attempts": 5,
-        "isp": "XIRGO",
-        "asn": "AS400032 Vickohm",
-        "ipapi_proxy": false,
-        "ipapi_hosting": false
-      },
       {
         "label": "draw 1",
         "ok": false,
-        "kick_reason": "speed 0.47 Mbps < 1.0",
+        "kick_reason": "speed test failed: <urlopen error Remote end closed connection without response>",
         "soft_flags": [],
-        "latency_s": 18.34,
-        "exit_ip": "37.203.168.193",
-        "country": "US",
-        "org": "AS6079 RCN",
-        "city": "Ashburn",
-        "region": "Virginia",
-        "transport": "curl",
-        "attempts": 5,
-        "isp": "RCN",
-        "asn": "AS6079 RCN",
-        "ipapi_proxy": true,
-        "ipapi_hosting": false,
-        "mbps": 0.47,
-        "speed_transport": "curl"
-      },
-      {
-        "label": "draw 2",
-        "ok": false,
-        "kick_reason": "speed 0.24 Mbps < 1.0",
-        "soft_flags": [],
-        "latency_s": 22.08,
-        "exit_ip": "209.50.172.190",
+        "latency_s": 6.35,
+        "exit_ip": "209.50.171.125",
         "country": "US",
         "org": "AS200373 3xK Tech GmbH",
         "city": "Ashburn",
@@ -62,17 +37,17 @@
         "isp": "3xK Tech GmbH",
         "asn": "AS200373 3xK Tech GmbH",
         "ipapi_proxy": true,
-        "ipapi_hosting": false,
-        "mbps": 0.24,
-        "speed_transport": "curl"
+        "ipapi_hosting": false
       },
       {
-        "label": "draw 3",
-        "ok": false,
-        "kick_reason": "speed test failed: <urlopen error Remote end closed connection without response>",
-        "soft_flags": [],
-        "latency_s": 10.73,
-        "exit_ip": "163.192.54.135",
+        "label": "draw 2",
+        "ok": true,
+        "kick_reason": "",
+        "soft_flags": [
+          "ipapi_hosting"
+        ],
+        "latency_s": 1.96,
+        "exit_ip": "163.192.27.60",
         "country": "US",
         "org": "AS31898 Oracle Corporation",
         "city": "San Jose",
@@ -82,7 +57,9 @@
         "isp": "Oracle Corporation",
         "asn": "AS31898 Oracle Corporation",
         "ipapi_proxy": false,
-        "ipapi_hosting": true
+        "ipapi_hosting": true,
+        "mbps": 1.1,
+        "speed_transport": "curl"
       }
     ]
   },
