@@ -3,16 +3,16 @@
   "kept_client_id": "01a26f91-0b01-bed6-d1ff-1ac97f38ab75",
   "kept": {
     "client_id": "01a26f91-0b01-bed6-d1ff-1ac97f38ab75",
-    "exit_ip": "78.105.172.51",
-    "city": "Ashburn",
-    "region": "Virginia",
-    "isp": "RCN",
-    "org": "AS6079 RCN",
-    "mbps": 3.25,
-    "latency_s": 3.7,
+    "exit_ip": "147.224.8.199",
+    "city": "San Jose",
+    "region": "California",
+    "isp": "Oracle Corporation",
+    "org": "AS31898 Oracle Corporation",
+    "mbps": 9.23,
+    "latency_s": 0.97,
     "soft_flags": [
-      "ipapi_proxy"
+      "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-14T03:22:38Z"
+    "last_verified_at": "2026-12-14T07:48:32Z"
   }
 }
