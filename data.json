@@ -1,64 +1,46 @@
 {
-  "generated_at": "2026-12-13T13:22:41Z",
+  "generated_at": "2026-12-14T03:22:38Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a26f91-0b01-bed6-d1ff-1ac97f38ab75",
-    "exit_ip": "163.192.27.60",
-    "city": "San Jose",
-    "region": "California",
-    "isp": "Oracle Corporation",
-    "org": "AS31898 Oracle Corporation",
-    "mbps": 1.1,
-    "latency_s": 1.96,
+    "exit_ip": "78.105.172.51",
+    "city": "Ashburn",
+    "region": "Virginia",
+    "isp": "RCN",
+    "org": "AS6079 RCN",
+    "mbps": 3.25,
+    "latency_s": 3.7,
     "soft_flags": [
-      "ipapi_hosting"
+      "ipapi_proxy"
     ],
-    "last_verified_at": "2026-12-13T13:22:41Z"
+    "last_verified_at": "2026-12-14T03:22:38Z"
   },
   "stats": {
-    "draws": 2,
-    "kicked": 1,
-    "kept_reused": false,
-    "outcome": "draw 2 passed",
+    "draws": 0,
+    "kicked": 0,
+    "kept_reused": true,
+    "outcome": "kept node still passing",
     "verdicts": [
       {
-        "label": "draw 1",
-        "ok": false,
-        "kick_reason": "speed test failed: <urlopen error Remote end closed connection without response>",
-        "soft_flags": [],
-        "latency_s": 6.35,
-        "exit_ip": "209.50.171.125",
+        "label": "kept",
+        "ok": true,
+        "kick_reason": "",
+        "soft_flags": [
+          "ipapi_proxy"
+        ],
+        "latency_s": 3.7,
+        "exit_ip": "78.105.172.51",
         "country": "US",
-        "org": "AS200373 3xK Tech GmbH",
+        "org": "AS6079 RCN",
         "city": "Ashburn",
         "region": "Virginia",
         "transport": "curl",
         "attempts": 5,
-        "isp": "3xK Tech GmbH",
-        "asn": "AS200373 3xK Tech GmbH",
+        "isp": "RCN",
+        "asn": "AS6079 RCN",
         "ipapi_proxy": true,
-        "ipapi_hosting": false
-      },
-      {
-        "label": "draw 2",
-        "ok": true,
-        "kick_reason": "",
-        "soft_flags": [
-          "ipapi_hosting"
-        ],
-        "latency_s": 1.96,
-        "exit_ip": "163.192.27.60",
-        "country": "US",
-        "org": "AS31898 Oracle Corporation",
-        "city": "San Jose",
-        "region": "California",
-        "transport": "curl",
-        "attempts": 5,
-        "isp": "Oracle Corporation",
-        "asn": "AS31898 Oracle Corporation",
-        "ipapi_proxy": false,
-        "ipapi_hosting": true,
-        "mbps": 1.1,
+        "ipapi_hosting": false,
+        "mbps": 3.25,
         "speed_transport": "curl"
       }
     ]
