@@ -1,3 +1,3 @@
-# URnetwork US residential — kept node (2026-12-14T07:48:32Z)
-# exit 147.224.8.199 San Jose California — Oracle Corporation — 9.23 Mbps
+# URnetwork US residential — kept node (2026-12-15T10:03:27Z)
+# exit 66.93.14.57 Seattle Washington — Atlas Networks Corporation — 12.33 Mbps
 # full proxy URLs: latest Actions artifact (login required)
