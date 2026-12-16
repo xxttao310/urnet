@@ -3,14 +3,16 @@
   "kept_client_id": "01a27927-7d20-bf01-e9cf-113980788888",
   "kept": {
     "client_id": "01a27927-7d20-bf01-e9cf-113980788888",
-    "exit_ip": "66.93.14.57",
-    "city": "Seattle",
-    "region": "Washington",
-    "isp": "Atlas Networks Corporation",
-    "org": "AS21743 Atlas Networks Corporation",
-    "mbps": 12.33,
-    "latency_s": 0.59,
-    "soft_flags": [],
-    "last_verified_at": "2026-12-15T10:03:27Z"
+    "exit_ip": "50.116.12.110",
+    "city": "Fremont",
+    "region": "California",
+    "isp": "Akamai Technologies, Inc.",
+    "org": "AS63949 Akamai Connected Cloud",
+    "mbps": 2.45,
+    "latency_s": 3.52,
+    "soft_flags": [
+      "ipapi_hosting"
+    ],
+    "last_verified_at": "2026-12-16T05:54:20Z"
   }
 }
