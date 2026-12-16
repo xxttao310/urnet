@@ -1,3 +1,3 @@
-# URnetwork US residential — kept node (2026-12-16T05:54:20Z)
-# exit 50.116.12.110 Fremont California — Akamai Technologies, Inc. — 2.45 Mbps
+# URnetwork US residential — kept node (2026-12-16T17:08:57Z)
+# exit 147.224.202.95 Chicago Illinois — Oracle Corporation — 2.32 Mbps
 # full proxy URLs: latest Actions artifact (login required)

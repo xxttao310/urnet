@@ -1,46 +1,66 @@
 {
-  "generated_at": "2026-12-16T05:54:20Z",
+  "generated_at": "2026-12-16T17:08:57Z",
   "source": "urnetwork",
   "kept": {
-    "client_id": "01a27927-7d20-bf01-e9cf-113980788888",
-    "exit_ip": "50.116.12.110",
-    "city": "Fremont",
-    "region": "California",
-    "isp": "Akamai Technologies, Inc.",
-    "org": "AS63949 Akamai Connected Cloud",
-    "mbps": 2.45,
-    "latency_s": 3.52,
+    "client_id": "01a27fd3-597e-a7fb-0d6f-12320f104e3a",
+    "exit_ip": "147.224.202.95",
+    "city": "Chicago",
+    "region": "Illinois",
+    "isp": "Oracle Corporation",
+    "org": "AS31898 Oracle Corporation",
+    "mbps": 2.32,
+    "latency_s": 1.38,
     "soft_flags": [
       "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-16T05:54:20Z"
+    "last_verified_at": "2026-12-16T17:08:57Z"
   },
   "stats": {
-    "draws": 0,
+    "draws": 1,
     "kicked": 0,
-    "kept_reused": true,
-    "outcome": "kept node still passing",
+    "kept_reused": false,
+    "outcome": "draw 1 passed",
     "verdicts": [
       {
         "label": "kept",
+        "ok": false,
+        "kick_reason": "speed 0.44 Mbps < 1.0",
+        "soft_flags": [],
+        "latency_s": 0.69,
+        "exit_ip": "64.204.234.38",
+        "country": "US",
+        "org": "AS21743 Atlas Networks Corporation",
+        "city": "Seattle",
+        "region": "Washington",
+        "transport": "curl",
+        "attempts": 5,
+        "isp": "Atlas Networks Corporation",
+        "asn": "AS21743 Atlas Networks Corporation",
+        "ipapi_proxy": false,
+        "ipapi_hosting": false,
+        "mbps": 0.44,
+        "speed_transport": "curl"
+      },
+      {
+        "label": "draw 1",
         "ok": true,
         "kick_reason": "",
         "soft_flags": [
           "ipapi_hosting"
         ],
-        "latency_s": 3.52,
-        "exit_ip": "50.116.12.110",
+        "latency_s": 1.38,
+        "exit_ip": "147.224.202.95",
         "country": "US",
-        "org": "AS63949 Akamai Connected Cloud",
-        "city": "Fremont",
-        "region": "California",
+        "org": "AS31898 Oracle Corporation",
+        "city": "Chicago",
+        "region": "Illinois",
         "transport": "curl",
         "attempts": 5,
-        "isp": "Akamai Technologies, Inc.",
-        "asn": "AS63949 Akamai Connected Cloud",
+        "isp": "Oracle Corporation",
+        "asn": "AS31898 Oracle Corporation",
         "ipapi_proxy": false,
         "ipapi_hosting": true,
-        "mbps": 2.45,
+        "mbps": 2.32,
         "speed_transport": "curl"
       }
     ]
