@@ -1,18 +1,16 @@
 {
   "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
-  "kept_client_id": "01a2814d-4fb0-5f88-ca36-e4524339ecbb",
+  "kept_client_id": "01a28288-5554-3a04-eabd-cf00904a9f38",
   "kept": {
-    "client_id": "01a2814d-4fb0-5f88-ca36-e4524339ecbb",
-    "exit_ip": "143.246.59.162",
-    "city": "Los Angeles",
-    "region": "California",
-    "isp": "AKILE-LAX",
-    "org": "AS213169 Catixs Ltd",
-    "mbps": 9.46,
-    "latency_s": 1.79,
-    "soft_flags": [
-      "ipapi_proxy"
-    ],
-    "last_verified_at": "2026-12-17T00:01:45Z"
+    "client_id": "01a28288-5554-3a04-eabd-cf00904a9f38",
+    "exit_ip": "66.93.14.154",
+    "city": "Seattle",
+    "region": "Washington",
+    "isp": "Atlas Networks Corporation",
+    "org": "AS21743 Atlas Networks Corporation",
+    "mbps": 6.85,
+    "latency_s": 2.83,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-17T05:45:52Z"
   }
 }
