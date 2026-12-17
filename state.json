@@ -3,16 +3,14 @@
   "kept_client_id": "01a28288-5554-3a04-eabd-cf00904a9f38",
   "kept": {
     "client_id": "01a28288-5554-3a04-eabd-cf00904a9f38",
-    "exit_ip": "23.136.172.188",
-    "city": "Dallas",
-    "region": "Texas",
-    "isp": "OVH SAS",
-    "org": "AS54953 Caliber Node, LLC",
-    "mbps": 16.59,
-    "latency_s": 1.69,
-    "soft_flags": [
-      "ipapi_proxy"
-    ],
-    "last_verified_at": "2026-12-17T12:55:34Z"
+    "exit_ip": "216.75.151.129",
+    "city": "Seattle",
+    "region": "Washington",
+    "isp": "Atlas Networks Corporation",
+    "org": "AS21743 Atlas Networks Corporation",
+    "mbps": 6.93,
+    "latency_s": 1.18,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-17T22:00:01Z"
   }
 }
