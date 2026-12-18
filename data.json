@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-12-18T05:13:32Z",
+  "generated_at": "2026-12-18T12:36:57Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a28288-5554-3a04-eabd-cf00904a9f38",
-    "exit_ip": "129.80.240.65",
-    "city": "Ashburn",
-    "region": "Virginia",
-    "isp": "Oracle Corporation",
-    "org": "AS31898 Oracle Corporation",
-    "mbps": 8.88,
-    "latency_s": 1.43,
-    "soft_flags": [
-      "ipapi_hosting"
-    ],
-    "last_verified_at": "2026-12-18T05:13:32Z"
+    "exit_ip": "73.36.194.84",
+    "city": "Algonquin",
+    "region": "Illinois",
+    "isp": "Comcast Cable Communications",
+    "org": "AS7922 Comcast Cable Communications, LLC",
+    "mbps": 2.97,
+    "latency_s": 28.06,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-18T12:36:57Z"
   },
   "stats": {
     "draws": 0,
@@ -25,22 +23,20 @@
         "label": "kept",
         "ok": true,
         "kick_reason": "",
-        "soft_flags": [
-          "ipapi_hosting"
-        ],
-        "latency_s": 1.43,
-        "exit_ip": "129.80.240.65",
+        "soft_flags": [],
+        "latency_s": 28.06,
+        "exit_ip": "73.36.194.84",
         "country": "US",
-        "org": "AS31898 Oracle Corporation",
-        "city": "Ashburn",
-        "region": "Virginia",
+        "org": "AS7922 Comcast Cable Communications, LLC",
+        "city": "Algonquin",
+        "region": "Illinois",
         "transport": "curl",
         "attempts": 5,
-        "isp": "Oracle Corporation",
-        "asn": "AS31898 Oracle Corporation",
+        "isp": "Comcast Cable Communications",
+        "asn": "AS7922 Comcast Cable Communications, LLC",
         "ipapi_proxy": false,
-        "ipapi_hosting": true,
-        "mbps": 8.88,
+        "ipapi_hosting": false,
+        "mbps": 2.97,
         "speed_transport": "curl"
       }
     ]
