@@ -1,16 +1,18 @@
 {
   "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
-  "kept_client_id": "01a28288-5554-3a04-eabd-cf00904a9f38",
+  "kept_client_id": "01a28b27-8b15-14bd-780a-40e8126496fb",
   "kept": {
-    "client_id": "01a28288-5554-3a04-eabd-cf00904a9f38",
-    "exit_ip": "73.36.194.84",
-    "city": "Algonquin",
-    "region": "Illinois",
-    "isp": "Comcast Cable Communications",
-    "org": "AS7922 Comcast Cable Communications, LLC",
-    "mbps": 2.97,
-    "latency_s": 28.06,
-    "soft_flags": [],
-    "last_verified_at": "2026-12-18T12:36:57Z"
+    "client_id": "01a28b27-8b15-14bd-780a-40e8126496fb",
+    "exit_ip": "137.131.53.155",
+    "city": "Phoenix",
+    "region": "Arizona",
+    "isp": "Oracle Corporation",
+    "org": "AS31898 Oracle Corporation",
+    "mbps": 8.2,
+    "latency_s": 2.48,
+    "soft_flags": [
+      "ipapi_hosting"
+    ],
+    "last_verified_at": "2026-12-18T21:56:43Z"
   }
 }
