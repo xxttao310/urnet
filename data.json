@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-17T22:00:01Z",
+  "generated_at": "2026-12-18T05:13:32Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a28288-5554-3a04-eabd-cf00904a9f38",
-    "exit_ip": "216.75.151.129",
-    "city": "Seattle",
-    "region": "Washington",
-    "isp": "Atlas Networks Corporation",
-    "org": "AS21743 Atlas Networks Corporation",
-    "mbps": 6.93,
-    "latency_s": 1.18,
-    "soft_flags": [],
-    "last_verified_at": "2026-12-17T22:00:01Z"
+    "exit_ip": "129.80.240.65",
+    "city": "Ashburn",
+    "region": "Virginia",
+    "isp": "Oracle Corporation",
+    "org": "AS31898 Oracle Corporation",
+    "mbps": 8.88,
+    "latency_s": 1.43,
+    "soft_flags": [
+      "ipapi_hosting"
+    ],
+    "last_verified_at": "2026-12-18T05:13:32Z"
   },
   "stats": {
     "draws": 0,
@@ -23,20 +25,22 @@
         "label": "kept",
         "ok": true,
         "kick_reason": "",
-        "soft_flags": [],
-        "latency_s": 1.18,
-        "exit_ip": "216.75.151.129",
+        "soft_flags": [
+          "ipapi_hosting"
+        ],
+        "latency_s": 1.43,
+        "exit_ip": "129.80.240.65",
         "country": "US",
-        "org": "AS21743 Atlas Networks Corporation",
-        "city": "Seattle",
-        "region": "Washington",
+        "org": "AS31898 Oracle Corporation",
+        "city": "Ashburn",
+        "region": "Virginia",
         "transport": "curl",
         "attempts": 5,
-        "isp": "Atlas Networks Corporation",
-        "asn": "AS21743 Atlas Networks Corporation",
+        "isp": "Oracle Corporation",
+        "asn": "AS31898 Oracle Corporation",
         "ipapi_proxy": false,
-        "ipapi_hosting": false,
-        "mbps": 6.93,
+        "ipapi_hosting": true,
+        "mbps": 8.88,
         "speed_transport": "curl"
       }
     ]
