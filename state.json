@@ -1,18 +1,18 @@
 {
   "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
-  "kept_client_id": "01a28b27-8b15-14bd-780a-40e8126496fb",
+  "kept_client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
   "kept": {
-    "client_id": "01a28b27-8b15-14bd-780a-40e8126496fb",
-    "exit_ip": "104.207.37.15",
-    "city": "Ashburn",
-    "region": "Virginia",
-    "isp": "3xK Tech GmbH",
-    "org": "AS200373 3xK Tech GmbH",
-    "mbps": 2.36,
-    "latency_s": 2.64,
+    "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
+    "exit_ip": "129.153.79.222",
+    "city": "Phoenix",
+    "region": "Arizona",
+    "isp": "Oracle Corporation",
+    "org": "AS31898 Oracle Corporation",
+    "mbps": 14.27,
+    "latency_s": 0.64,
     "soft_flags": [
-      "ipapi_proxy"
+      "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-19T11:56:45Z"
+    "last_verified_at": "2026-12-19T16:59:28Z"
   }
 }
