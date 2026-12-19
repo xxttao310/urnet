@@ -3,16 +3,16 @@
   "kept_client_id": "01a28b27-8b15-14bd-780a-40e8126496fb",
   "kept": {
     "client_id": "01a28b27-8b15-14bd-780a-40e8126496fb",
-    "exit_ip": "137.131.53.155",
-    "city": "Phoenix",
-    "region": "Arizona",
+    "exit_ip": "167.234.221.58",
+    "city": "San Jose",
+    "region": "California",
     "isp": "Oracle Corporation",
     "org": "AS31898 Oracle Corporation",
-    "mbps": 8.2,
-    "latency_s": 2.48,
+    "mbps": 24.33,
+    "latency_s": 0.4,
     "soft_flags": [
       "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-18T21:56:43Z"
+    "last_verified_at": "2026-12-19T05:02:33Z"
   }
 }
