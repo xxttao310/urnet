@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-12-19T21:13:27Z",
+  "generated_at": "2026-12-20T04:53:12Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
-    "exit_ip": "195.63.8.19",
-    "city": "Jersey City",
-    "region": "New Jersey",
-    "isp": "3xK Tech GmbH",
-    "org": "AS200373 3xK Tech GmbH",
-    "mbps": 14.12,
-    "latency_s": 5.01,
-    "soft_flags": [
-      "ipapi_proxy"
-    ],
-    "last_verified_at": "2026-12-19T21:13:27Z"
+    "exit_ip": "66.117.131.34",
+    "city": "Seattle",
+    "region": "Washington",
+    "isp": "Atlas Networks Corporation",
+    "org": "AS21743 Atlas Networks Corporation",
+    "mbps": 11.52,
+    "latency_s": 1.27,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-20T04:53:12Z"
   },
   "stats": {
     "draws": 0,
@@ -25,22 +23,20 @@
         "label": "kept",
         "ok": true,
         "kick_reason": "",
-        "soft_flags": [
-          "ipapi_proxy"
-        ],
-        "latency_s": 5.01,
-        "exit_ip": "195.63.8.19",
+        "soft_flags": [],
+        "latency_s": 1.27,
+        "exit_ip": "66.117.131.34",
         "country": "US",
-        "org": "AS200373 3xK Tech GmbH",
-        "city": "Jersey City",
-        "region": "New Jersey",
+        "org": "AS21743 Atlas Networks Corporation",
+        "city": "Seattle",
+        "region": "Washington",
         "transport": "curl",
         "attempts": 5,
-        "isp": "3xK Tech GmbH",
-        "asn": "AS200373 3xK Tech GmbH",
-        "ipapi_proxy": true,
+        "isp": "Atlas Networks Corporation",
+        "asn": "AS21743 Atlas Networks Corporation",
+        "ipapi_proxy": false,
         "ipapi_hosting": false,
-        "mbps": 14.12,
+        "mbps": 11.52,
         "speed_transport": "curl"
       }
     ]

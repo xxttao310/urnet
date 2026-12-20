@@ -3,16 +3,14 @@
   "kept_client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
   "kept": {
     "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
-    "exit_ip": "195.63.8.19",
-    "city": "Jersey City",
-    "region": "New Jersey",
-    "isp": "3xK Tech GmbH",
-    "org": "AS200373 3xK Tech GmbH",
-    "mbps": 14.12,
-    "latency_s": 5.01,
-    "soft_flags": [
-      "ipapi_proxy"
-    ],
-    "last_verified_at": "2026-12-19T21:13:27Z"
+    "exit_ip": "66.117.131.34",
+    "city": "Seattle",
+    "region": "Washington",
+    "isp": "Atlas Networks Corporation",
+    "org": "AS21743 Atlas Networks Corporation",
+    "mbps": 11.52,
+    "latency_s": 1.27,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-20T04:53:12Z"
   }
 }
