@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-20T17:16:53Z",
+  "generated_at": "2026-12-20T21:31:04Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
-    "exit_ip": "209.50.172.165",
-    "city": "Ashburn",
-    "region": "Virginia",
-    "isp": "3xK Tech GmbH",
-    "org": "AS200373 3xK Tech GmbH",
-    "mbps": 4.82,
-    "latency_s": 2.98,
+    "exit_ip": "144.172.93.239",
+    "city": "Ogden",
+    "region": "Utah",
+    "isp": "RouterHosting LLC",
+    "org": "AS14956 RouterHosting LLC",
+    "mbps": 8.15,
+    "latency_s": 2.12,
     "soft_flags": [
-      "ipapi_proxy"
+      "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-20T17:16:53Z"
+    "last_verified_at": "2026-12-20T21:31:04Z"
   },
   "stats": {
     "draws": 0,
@@ -26,21 +26,21 @@
         "ok": true,
         "kick_reason": "",
         "soft_flags": [
-          "ipapi_proxy"
+          "ipapi_hosting"
         ],
-        "latency_s": 2.98,
-        "exit_ip": "209.50.172.165",
+        "latency_s": 2.12,
+        "exit_ip": "144.172.93.239",
         "country": "US",
-        "org": "AS200373 3xK Tech GmbH",
-        "city": "Ashburn",
-        "region": "Virginia",
+        "org": "AS14956 RouterHosting LLC",
+        "city": "Ogden",
+        "region": "Utah",
         "transport": "curl",
         "attempts": 5,
-        "isp": "3xK Tech GmbH",
-        "asn": "AS200373 3xK Tech GmbH",
-        "ipapi_proxy": true,
-        "ipapi_hosting": false,
-        "mbps": 4.82,
+        "isp": "RouterHosting LLC",
+        "asn": "AS14956 RouterHosting LLC",
+        "ipapi_proxy": false,
+        "ipapi_hosting": true,
+        "mbps": 8.15,
         "speed_transport": "curl"
       }
     ]
