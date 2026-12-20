@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-20T12:04:12Z",
+  "generated_at": "2026-12-20T17:16:53Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
-    "exit_ip": "193.25.215.142",
-    "city": "Los Angeles",
-    "region": "California",
-    "isp": "ReadyDedis, LLC",
-    "org": "AS397966 ReadyDedis, LLC",
-    "mbps": 9.21,
-    "latency_s": 1.44,
+    "exit_ip": "209.50.172.165",
+    "city": "Ashburn",
+    "region": "Virginia",
+    "isp": "3xK Tech GmbH",
+    "org": "AS200373 3xK Tech GmbH",
+    "mbps": 4.82,
+    "latency_s": 2.98,
     "soft_flags": [
       "ipapi_proxy"
     ],
-    "last_verified_at": "2026-12-20T12:04:12Z"
+    "last_verified_at": "2026-12-20T17:16:53Z"
   },
   "stats": {
     "draws": 0,
@@ -28,19 +28,19 @@
         "soft_flags": [
           "ipapi_proxy"
         ],
-        "latency_s": 1.44,
-        "exit_ip": "193.25.215.142",
+        "latency_s": 2.98,
+        "exit_ip": "209.50.172.165",
         "country": "US",
-        "org": "AS397966 ReadyDedis, LLC",
-        "city": "Los Angeles",
-        "region": "California",
+        "org": "AS200373 3xK Tech GmbH",
+        "city": "Ashburn",
+        "region": "Virginia",
         "transport": "curl",
         "attempts": 5,
-        "isp": "ReadyDedis, LLC",
-        "asn": "AS397966 ReadyDedis, LLC",
+        "isp": "3xK Tech GmbH",
+        "asn": "AS200373 3xK Tech GmbH",
         "ipapi_proxy": true,
         "ipapi_hosting": false,
-        "mbps": 9.21,
+        "mbps": 4.82,
         "speed_transport": "curl"
       }
     ]

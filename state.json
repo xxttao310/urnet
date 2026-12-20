@@ -3,16 +3,16 @@
   "kept_client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
   "kept": {
     "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
-    "exit_ip": "193.25.215.142",
-    "city": "Los Angeles",
-    "region": "California",
-    "isp": "ReadyDedis, LLC",
-    "org": "AS397966 ReadyDedis, LLC",
-    "mbps": 9.21,
-    "latency_s": 1.44,
+    "exit_ip": "209.50.172.165",
+    "city": "Ashburn",
+    "region": "Virginia",
+    "isp": "3xK Tech GmbH",
+    "org": "AS200373 3xK Tech GmbH",
+    "mbps": 4.82,
+    "latency_s": 2.98,
     "soft_flags": [
       "ipapi_proxy"
     ],
-    "last_verified_at": "2026-12-20T12:04:12Z"
+    "last_verified_at": "2026-12-20T17:16:53Z"
   }
 }
