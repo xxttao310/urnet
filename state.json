@@ -3,16 +3,14 @@
   "kept_client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
   "kept": {
     "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
-    "exit_ip": "144.172.93.239",
-    "city": "Ogden",
-    "region": "Utah",
-    "isp": "RouterHosting LLC",
-    "org": "AS14956 RouterHosting LLC",
-    "mbps": 8.15,
-    "latency_s": 2.12,
-    "soft_flags": [
-      "ipapi_hosting"
-    ],
-    "last_verified_at": "2026-12-20T21:31:04Z"
+    "exit_ip": "64.204.234.72",
+    "city": "Seattle",
+    "region": "Washington",
+    "isp": "Atlas Networks Corporation",
+    "org": "AS21743 Atlas Networks Corporation",
+    "mbps": 8.8,
+    "latency_s": 1.13,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-21T05:28:53Z"
   }
 }

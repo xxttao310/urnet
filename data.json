@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-12-20T21:31:04Z",
+  "generated_at": "2026-12-21T05:28:53Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
-    "exit_ip": "144.172.93.239",
-    "city": "Ogden",
-    "region": "Utah",
-    "isp": "RouterHosting LLC",
-    "org": "AS14956 RouterHosting LLC",
-    "mbps": 8.15,
-    "latency_s": 2.12,
-    "soft_flags": [
-      "ipapi_hosting"
-    ],
-    "last_verified_at": "2026-12-20T21:31:04Z"
+    "exit_ip": "64.204.234.72",
+    "city": "Seattle",
+    "region": "Washington",
+    "isp": "Atlas Networks Corporation",
+    "org": "AS21743 Atlas Networks Corporation",
+    "mbps": 8.8,
+    "latency_s": 1.13,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-21T05:28:53Z"
   },
   "stats": {
     "draws": 0,
@@ -25,22 +23,20 @@
         "label": "kept",
         "ok": true,
         "kick_reason": "",
-        "soft_flags": [
-          "ipapi_hosting"
-        ],
-        "latency_s": 2.12,
-        "exit_ip": "144.172.93.239",
+        "soft_flags": [],
+        "latency_s": 1.13,
+        "exit_ip": "64.204.234.72",
         "country": "US",
-        "org": "AS14956 RouterHosting LLC",
-        "city": "Ogden",
-        "region": "Utah",
+        "org": "AS21743 Atlas Networks Corporation",
+        "city": "Seattle",
+        "region": "Washington",
         "transport": "curl",
         "attempts": 5,
-        "isp": "RouterHosting LLC",
-        "asn": "AS14956 RouterHosting LLC",
+        "isp": "Atlas Networks Corporation",
+        "asn": "AS21743 Atlas Networks Corporation",
         "ipapi_proxy": false,
-        "ipapi_hosting": true,
-        "mbps": 8.15,
+        "ipapi_hosting": false,
+        "mbps": 8.8,
         "speed_transport": "curl"
       }
     ]
