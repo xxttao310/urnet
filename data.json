@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-22T00:28:54Z",
+  "generated_at": "2026-12-22T13:54:36Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
-    "exit_ip": "195.63.6.171",
-    "city": "Jersey City",
-    "region": "New Jersey",
-    "isp": "3xK Tech GmbH",
-    "org": "AS200373 3xK Tech GmbH",
-    "mbps": 3.47,
-    "latency_s": 3.13,
+    "exit_ip": "143.246.59.193",
+    "city": "Los Angeles",
+    "region": "California",
+    "isp": "AKILE-LAX",
+    "org": "AS213169 Catixs Ltd",
+    "mbps": 10.18,
+    "latency_s": 0.5,
     "soft_flags": [
       "ipapi_proxy"
     ],
-    "last_verified_at": "2026-12-22T00:28:54Z"
+    "last_verified_at": "2026-12-22T13:54:36Z"
   },
   "stats": {
     "draws": 0,
@@ -28,19 +28,19 @@
         "soft_flags": [
           "ipapi_proxy"
         ],
-        "latency_s": 3.13,
-        "exit_ip": "195.63.6.171",
+        "latency_s": 0.5,
+        "exit_ip": "143.246.59.193",
         "country": "US",
-        "org": "AS200373 3xK Tech GmbH",
-        "city": "Jersey City",
-        "region": "New Jersey",
+        "org": "AS213169 Catixs Ltd",
+        "city": "Los Angeles",
+        "region": "California",
         "transport": "curl",
         "attempts": 5,
-        "isp": "3xK Tech GmbH",
-        "asn": "AS200373 3xK Tech GmbH",
+        "isp": "AKILE-LAX",
+        "asn": "AS213169 Catixs Ltd",
         "ipapi_proxy": true,
         "ipapi_hosting": false,
-        "mbps": 3.47,
+        "mbps": 10.18,
         "speed_transport": "curl"
       }
     ]
