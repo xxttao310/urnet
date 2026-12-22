@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-22T13:54:36Z",
+  "generated_at": "2026-12-22T23:00:08Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
-    "exit_ip": "143.246.59.193",
+    "exit_ip": "96.44.179.220",
     "city": "Los Angeles",
     "region": "California",
-    "isp": "AKILE-LAX",
-    "org": "AS213169 Catixs Ltd",
-    "mbps": 10.18,
-    "latency_s": 0.5,
+    "isp": "HostPapa",
+    "org": "AS36352 HostPapa",
+    "mbps": 10.37,
+    "latency_s": 0.95,
     "soft_flags": [
-      "ipapi_proxy"
+      "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-22T13:54:36Z"
+    "last_verified_at": "2026-12-22T23:00:08Z"
   },
   "stats": {
     "draws": 0,
@@ -26,21 +26,21 @@
         "ok": true,
         "kick_reason": "",
         "soft_flags": [
-          "ipapi_proxy"
+          "ipapi_hosting"
         ],
-        "latency_s": 0.5,
-        "exit_ip": "143.246.59.193",
+        "latency_s": 0.95,
+        "exit_ip": "96.44.179.220",
         "country": "US",
-        "org": "AS213169 Catixs Ltd",
+        "org": "AS36352 HostPapa",
         "city": "Los Angeles",
         "region": "California",
         "transport": "curl",
         "attempts": 5,
-        "isp": "AKILE-LAX",
-        "asn": "AS213169 Catixs Ltd",
-        "ipapi_proxy": true,
-        "ipapi_hosting": false,
-        "mbps": 10.18,
+        "isp": "HostPapa",
+        "asn": "AS36352 HostPapa",
+        "ipapi_proxy": false,
+        "ipapi_hosting": true,
+        "mbps": 10.37,
         "speed_transport": "curl"
       }
     ]
