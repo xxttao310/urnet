@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-21T15:02:20Z",
+  "generated_at": "2026-12-22T00:28:54Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
-    "exit_ip": "5.151.165.114",
-    "city": "Centreville",
-    "region": "Virginia",
-    "isp": "Cox Communications Inc.",
-    "org": "AS22773 Cox Communications, LLC",
-    "mbps": 1.39,
-    "latency_s": 15.86,
-    "soft_flags": [],
-    "last_verified_at": "2026-12-21T15:02:20Z"
+    "exit_ip": "195.63.6.171",
+    "city": "Jersey City",
+    "region": "New Jersey",
+    "isp": "3xK Tech GmbH",
+    "org": "AS200373 3xK Tech GmbH",
+    "mbps": 3.47,
+    "latency_s": 3.13,
+    "soft_flags": [
+      "ipapi_proxy"
+    ],
+    "last_verified_at": "2026-12-22T00:28:54Z"
   },
   "stats": {
     "draws": 0,
@@ -23,20 +25,22 @@
         "label": "kept",
         "ok": true,
         "kick_reason": "",
-        "soft_flags": [],
-        "latency_s": 15.86,
-        "exit_ip": "5.151.165.114",
+        "soft_flags": [
+          "ipapi_proxy"
+        ],
+        "latency_s": 3.13,
+        "exit_ip": "195.63.6.171",
         "country": "US",
-        "org": "AS22773 Cox Communications, LLC",
-        "city": "Centreville",
-        "region": "Virginia",
+        "org": "AS200373 3xK Tech GmbH",
+        "city": "Jersey City",
+        "region": "New Jersey",
         "transport": "curl",
         "attempts": 5,
-        "isp": "Cox Communications Inc.",
-        "asn": "AS22773 Cox Communications, LLC",
-        "ipapi_proxy": false,
+        "isp": "3xK Tech GmbH",
+        "asn": "AS200373 3xK Tech GmbH",
+        "ipapi_proxy": true,
         "ipapi_hosting": false,
-        "mbps": 1.39,
+        "mbps": 3.47,
         "speed_transport": "curl"
       }
     ]
