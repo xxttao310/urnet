@@ -1,18 +1,18 @@
 {
   "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
-  "kept_client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
+  "kept_client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
   "kept": {
-    "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
-    "exit_ip": "96.44.179.220",
-    "city": "Los Angeles",
-    "region": "California",
-    "isp": "HostPapa",
-    "org": "AS36352 HostPapa",
-    "mbps": 10.37,
-    "latency_s": 0.95,
+    "client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
+    "exit_ip": "141.148.147.73",
+    "city": "Phoenix",
+    "region": "Arizona",
+    "isp": "Oracle Corporation",
+    "org": "AS31898 Oracle Corporation",
+    "mbps": 11.3,
+    "latency_s": 0.74,
     "soft_flags": [
       "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-22T23:00:08Z"
+    "last_verified_at": "2026-12-23T05:55:05Z"
   }
 }

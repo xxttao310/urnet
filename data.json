@@ -1,46 +1,66 @@
 {
-  "generated_at": "2026-12-22T23:00:08Z",
+  "generated_at": "2026-12-23T05:55:05Z",
   "source": "urnetwork",
   "kept": {
-    "client_id": "01a28f3d-cb26-a9b1-c53c-d15b10cc4ddd",
-    "exit_ip": "96.44.179.220",
-    "city": "Los Angeles",
-    "region": "California",
-    "isp": "HostPapa",
-    "org": "AS36352 HostPapa",
-    "mbps": 10.37,
-    "latency_s": 0.95,
+    "client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
+    "exit_ip": "141.148.147.73",
+    "city": "Phoenix",
+    "region": "Arizona",
+    "isp": "Oracle Corporation",
+    "org": "AS31898 Oracle Corporation",
+    "mbps": 11.3,
+    "latency_s": 0.74,
     "soft_flags": [
       "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-22T23:00:08Z"
+    "last_verified_at": "2026-12-23T05:55:05Z"
   },
   "stats": {
-    "draws": 0,
+    "draws": 1,
     "kicked": 0,
-    "kept_reused": true,
-    "outcome": "kept node still passing",
+    "kept_reused": false,
+    "outcome": "draw 1 passed",
     "verdicts": [
       {
         "label": "kept",
+        "ok": false,
+        "kick_reason": "ip-api proxy+hosting both flagged",
+        "soft_flags": [],
+        "latency_s": 13.23,
+        "exit_ip": "150.136.14.249",
+        "country": "US",
+        "org": "AS31898 Oracle Corporation",
+        "city": "Ashburn",
+        "region": "Virginia",
+        "transport": "curl",
+        "attempts": 5,
+        "isp": "Oracle Corporation",
+        "asn": "AS31898 Oracle Corporation",
+        "ipapi_proxy": true,
+        "ipapi_hosting": true,
+        "mbps": 2.37,
+        "speed_transport": "curl"
+      },
+      {
+        "label": "draw 1",
         "ok": true,
         "kick_reason": "",
         "soft_flags": [
           "ipapi_hosting"
         ],
-        "latency_s": 0.95,
-        "exit_ip": "96.44.179.220",
+        "latency_s": 0.74,
+        "exit_ip": "141.148.147.73",
         "country": "US",
-        "org": "AS36352 HostPapa",
-        "city": "Los Angeles",
-        "region": "California",
+        "org": "AS31898 Oracle Corporation",
+        "city": "Phoenix",
+        "region": "Arizona",
         "transport": "curl",
         "attempts": 5,
-        "isp": "HostPapa",
-        "asn": "AS36352 HostPapa",
+        "isp": "Oracle Corporation",
+        "asn": "AS31898 Oracle Corporation",
         "ipapi_proxy": false,
         "ipapi_hosting": true,
-        "mbps": 10.37,
+        "mbps": 11.3,
         "speed_transport": "curl"
       }
     ]
