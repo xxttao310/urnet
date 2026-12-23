@@ -1,66 +1,46 @@
 {
-  "generated_at": "2026-12-23T05:55:05Z",
+  "generated_at": "2026-12-23T13:39:27Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
-    "exit_ip": "141.148.147.73",
-    "city": "Phoenix",
-    "region": "Arizona",
-    "isp": "Oracle Corporation",
-    "org": "AS31898 Oracle Corporation",
-    "mbps": 11.3,
-    "latency_s": 0.74,
+    "exit_ip": "172.235.50.144",
+    "city": "Los Angeles",
+    "region": "California",
+    "isp": "Akamai Technologies, Inc.",
+    "org": "AS63949 Akamai Connected Cloud",
+    "mbps": 8.27,
+    "latency_s": 1.05,
     "soft_flags": [
       "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-23T05:55:05Z"
+    "last_verified_at": "2026-12-23T13:39:27Z"
   },
   "stats": {
-    "draws": 1,
+    "draws": 0,
     "kicked": 0,
-    "kept_reused": false,
-    "outcome": "draw 1 passed",
+    "kept_reused": true,
+    "outcome": "kept node still passing",
     "verdicts": [
       {
         "label": "kept",
-        "ok": false,
-        "kick_reason": "ip-api proxy+hosting both flagged",
-        "soft_flags": [],
-        "latency_s": 13.23,
-        "exit_ip": "150.136.14.249",
-        "country": "US",
-        "org": "AS31898 Oracle Corporation",
-        "city": "Ashburn",
-        "region": "Virginia",
-        "transport": "curl",
-        "attempts": 5,
-        "isp": "Oracle Corporation",
-        "asn": "AS31898 Oracle Corporation",
-        "ipapi_proxy": true,
-        "ipapi_hosting": true,
-        "mbps": 2.37,
-        "speed_transport": "curl"
-      },
-      {
-        "label": "draw 1",
         "ok": true,
         "kick_reason": "",
         "soft_flags": [
           "ipapi_hosting"
         ],
-        "latency_s": 0.74,
-        "exit_ip": "141.148.147.73",
+        "latency_s": 1.05,
+        "exit_ip": "172.235.50.144",
         "country": "US",
-        "org": "AS31898 Oracle Corporation",
-        "city": "Phoenix",
-        "region": "Arizona",
+        "org": "AS63949 Akamai Connected Cloud",
+        "city": "Los Angeles",
+        "region": "California",
         "transport": "curl",
         "attempts": 5,
-        "isp": "Oracle Corporation",
-        "asn": "AS31898 Oracle Corporation",
+        "isp": "Akamai Technologies, Inc.",
+        "asn": "AS63949 Akamai Connected Cloud",
         "ipapi_proxy": false,
         "ipapi_hosting": true,
-        "mbps": 11.3,
+        "mbps": 8.27,
         "speed_transport": "curl"
       }
     ]
