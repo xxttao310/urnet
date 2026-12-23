@@ -3,16 +3,16 @@
   "kept_client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
   "kept": {
     "client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
-    "exit_ip": "172.235.50.144",
-    "city": "Los Angeles",
-    "region": "California",
-    "isp": "Akamai Technologies, Inc.",
-    "org": "AS63949 Akamai Connected Cloud",
-    "mbps": 8.27,
-    "latency_s": 1.05,
+    "exit_ip": "95.134.1.18",
+    "city": "Ashburn",
+    "region": "Virginia",
+    "isp": "RCN",
+    "org": "AS6079 RCN",
+    "mbps": 1.25,
+    "latency_s": 4.43,
     "soft_flags": [
-      "ipapi_hosting"
+      "ipapi_proxy"
     ],
-    "last_verified_at": "2026-12-23T13:39:27Z"
+    "last_verified_at": "2026-12-23T22:52:30Z"
   }
 }
