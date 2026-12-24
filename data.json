@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-24T13:44:57Z",
+  "generated_at": "2026-12-24T22:49:23Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
-    "exit_ip": "216.26.231.208",
-    "city": "Ashburn",
-    "region": "Virginia",
-    "isp": "3xK Tech GmbH",
-    "org": "AS200373 3xK Tech GmbH",
-    "mbps": 7.59,
-    "latency_s": 1.25,
+    "exit_ip": "172.235.50.156",
+    "city": "Los Angeles",
+    "region": "California",
+    "isp": "Akamai Technologies, Inc.",
+    "org": "AS63949 Akamai Connected Cloud",
+    "mbps": 7.65,
+    "latency_s": 1.24,
     "soft_flags": [
-      "ipapi_proxy"
+      "ipapi_hosting"
     ],
-    "last_verified_at": "2026-12-24T13:44:57Z"
+    "last_verified_at": "2026-12-24T22:49:23Z"
   },
   "stats": {
     "draws": 0,
@@ -26,21 +26,21 @@
         "ok": true,
         "kick_reason": "",
         "soft_flags": [
-          "ipapi_proxy"
+          "ipapi_hosting"
         ],
-        "latency_s": 1.25,
-        "exit_ip": "216.26.231.208",
+        "latency_s": 1.24,
+        "exit_ip": "172.235.50.156",
         "country": "US",
-        "org": "AS200373 3xK Tech GmbH",
-        "city": "Ashburn",
-        "region": "Virginia",
+        "org": "AS63949 Akamai Connected Cloud",
+        "city": "Los Angeles",
+        "region": "California",
         "transport": "curl",
         "attempts": 5,
-        "isp": "3xK Tech GmbH",
-        "asn": "AS200373 3xK Tech GmbH",
-        "ipapi_proxy": true,
-        "ipapi_hosting": false,
-        "mbps": 7.59,
+        "isp": "Akamai Technologies, Inc.",
+        "asn": "AS63949 Akamai Connected Cloud",
+        "ipapi_proxy": false,
+        "ipapi_hosting": true,
+        "mbps": 7.65,
         "speed_transport": "curl"
       }
     ]
