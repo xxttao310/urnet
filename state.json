@@ -3,16 +3,14 @@
   "kept_client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
   "kept": {
     "client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
-    "exit_ip": "95.134.1.18",
-    "city": "Ashburn",
+    "exit_ip": "95.175.129.58",
+    "city": "Centreville",
     "region": "Virginia",
-    "isp": "RCN",
-    "org": "AS6079 RCN",
-    "mbps": 1.25,
-    "latency_s": 4.43,
-    "soft_flags": [
-      "ipapi_proxy"
-    ],
-    "last_verified_at": "2026-12-23T22:52:30Z"
+    "isp": "Cox Communications Inc.",
+    "org": "AS22773 Cox Communications, LLC",
+    "mbps": 6.97,
+    "latency_s": 1.43,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-24T05:57:55Z"
   }
 }
