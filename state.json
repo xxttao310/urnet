@@ -3,16 +3,14 @@
   "kept_client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
   "kept": {
     "client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
-    "exit_ip": "172.235.50.156",
-    "city": "Los Angeles",
-    "region": "California",
-    "isp": "Akamai Technologies, Inc.",
-    "org": "AS63949 Akamai Connected Cloud",
-    "mbps": 7.65,
-    "latency_s": 1.24,
-    "soft_flags": [
-      "ipapi_hosting"
-    ],
-    "last_verified_at": "2026-12-24T22:49:23Z"
+    "exit_ip": "2.56.110.10",
+    "city": "Chicago",
+    "region": "Illinois",
+    "isp": "Octopus Web Solution Inc",
+    "org": "AS62816 OCTOPUS WEB SOLUTION INC",
+    "mbps": 7.19,
+    "latency_s": 2.07,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-25T05:53:52Z"
   }
 }
