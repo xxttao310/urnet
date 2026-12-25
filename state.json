@@ -1,18 +1,16 @@
 {
   "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
-  "kept_client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
+  "kept_client_id": "01a2af66-54a7-997d-3f84-96ace380251f",
   "kept": {
-    "client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
-    "exit_ip": "45.76.244.229",
-    "city": "Kent",
-    "region": "Washington",
-    "isp": "The Constant Company",
-    "org": "AS20473 The Constant Company, LLC",
-    "mbps": 12.38,
-    "latency_s": 19.83,
-    "soft_flags": [
-      "ipapi_hosting"
-    ],
-    "last_verified_at": "2026-12-25T13:38:32Z"
+    "client_id": "01a2af66-54a7-997d-3f84-96ace380251f",
+    "exit_ip": "137.155.108.2",
+    "city": "Centreville",
+    "region": "Virginia",
+    "isp": "Cox Communications Inc.",
+    "org": "AS22773 Cox Communications, LLC",
+    "mbps": 8.23,
+    "latency_s": 1.06,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-25T22:51:36Z"
   }
 }
