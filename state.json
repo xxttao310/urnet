@@ -3,14 +3,16 @@
   "kept_client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
   "kept": {
     "client_id": "01a2a176-f928-eeb4-b769-4e840c27b9ea",
-    "exit_ip": "2.56.110.10",
-    "city": "Chicago",
-    "region": "Illinois",
-    "isp": "Octopus Web Solution Inc",
-    "org": "AS62816 OCTOPUS WEB SOLUTION INC",
-    "mbps": 7.19,
-    "latency_s": 2.07,
-    "soft_flags": [],
-    "last_verified_at": "2026-12-25T05:53:52Z"
+    "exit_ip": "45.76.244.229",
+    "city": "Kent",
+    "region": "Washington",
+    "isp": "The Constant Company",
+    "org": "AS20473 The Constant Company, LLC",
+    "mbps": 12.38,
+    "latency_s": 19.83,
+    "soft_flags": [
+      "ipapi_hosting"
+    ],
+    "last_verified_at": "2026-12-25T13:38:32Z"
   }
 }
