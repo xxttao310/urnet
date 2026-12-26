@@ -3,14 +3,16 @@
   "kept_client_id": "01a2af66-54a7-997d-3f84-96ace380251f",
   "kept": {
     "client_id": "01a2af66-54a7-997d-3f84-96ace380251f",
-    "exit_ip": "137.155.108.2",
-    "city": "Centreville",
-    "region": "Virginia",
-    "isp": "Cox Communications Inc.",
-    "org": "AS22773 Cox Communications, LLC",
-    "mbps": 8.23,
-    "latency_s": 1.06,
-    "soft_flags": [],
-    "last_verified_at": "2026-12-25T22:51:36Z"
+    "exit_ip": "147.224.36.75",
+    "city": "San Jose",
+    "region": "California",
+    "isp": "Oracle Corporation",
+    "org": "AS31898 Oracle Corporation",
+    "mbps": 9.78,
+    "latency_s": 0.63,
+    "soft_flags": [
+      "ipapi_hosting"
+    ],
+    "last_verified_at": "2026-12-26T05:45:46Z"
   }
 }
