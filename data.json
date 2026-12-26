@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-26T05:45:46Z",
+  "generated_at": "2026-12-26T12:54:51Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a2af66-54a7-997d-3f84-96ace380251f",
-    "exit_ip": "147.224.36.75",
-    "city": "San Jose",
-    "region": "California",
-    "isp": "Oracle Corporation",
-    "org": "AS31898 Oracle Corporation",
-    "mbps": 9.78,
-    "latency_s": 0.63,
+    "exit_ip": "45.3.39.117",
+    "city": "Ashburn",
+    "region": "Virginia",
+    "isp": "3xK Tech GmbH",
+    "org": "AS200373 3xK Tech GmbH",
+    "mbps": 6.84,
+    "latency_s": 1.43,
     "soft_flags": [
-      "ipapi_hosting"
+      "ipapi_proxy"
     ],
-    "last_verified_at": "2026-12-26T05:45:46Z"
+    "last_verified_at": "2026-12-26T12:54:51Z"
   },
   "stats": {
     "draws": 0,
@@ -26,21 +26,21 @@
         "ok": true,
         "kick_reason": "",
         "soft_flags": [
-          "ipapi_hosting"
+          "ipapi_proxy"
         ],
-        "latency_s": 0.63,
-        "exit_ip": "147.224.36.75",
+        "latency_s": 1.43,
+        "exit_ip": "45.3.39.117",
         "country": "US",
-        "org": "AS31898 Oracle Corporation",
-        "city": "San Jose",
-        "region": "California",
+        "org": "AS200373 3xK Tech GmbH",
+        "city": "Ashburn",
+        "region": "Virginia",
         "transport": "curl",
         "attempts": 5,
-        "isp": "Oracle Corporation",
-        "asn": "AS31898 Oracle Corporation",
-        "ipapi_proxy": false,
-        "ipapi_hosting": true,
-        "mbps": 9.78,
+        "isp": "3xK Tech GmbH",
+        "asn": "AS200373 3xK Tech GmbH",
+        "ipapi_proxy": true,
+        "ipapi_hosting": false,
+        "mbps": 6.84,
         "speed_transport": "curl"
       }
     ]
