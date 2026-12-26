@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-26T12:54:51Z",
+  "generated_at": "2026-12-26T21:44:27Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a2af66-54a7-997d-3f84-96ace380251f",
-    "exit_ip": "45.3.39.117",
-    "city": "Ashburn",
+    "exit_ip": "109.175.182.132",
+    "city": "Leesburg",
     "region": "Virginia",
-    "isp": "3xK Tech GmbH",
-    "org": "AS200373 3xK Tech GmbH",
-    "mbps": 6.84,
-    "latency_s": 1.43,
+    "isp": "as7029",
+    "org": "AS6079 RCN",
+    "mbps": 7.32,
+    "latency_s": 1.28,
     "soft_flags": [
       "ipapi_proxy"
     ],
-    "last_verified_at": "2026-12-26T12:54:51Z"
+    "last_verified_at": "2026-12-26T21:44:27Z"
   },
   "stats": {
     "draws": 0,
@@ -28,19 +28,19 @@
         "soft_flags": [
           "ipapi_proxy"
         ],
-        "latency_s": 1.43,
-        "exit_ip": "45.3.39.117",
+        "latency_s": 1.28,
+        "exit_ip": "109.175.182.132",
         "country": "US",
-        "org": "AS200373 3xK Tech GmbH",
-        "city": "Ashburn",
+        "org": "AS6079 RCN",
+        "city": "Leesburg",
         "region": "Virginia",
         "transport": "curl",
         "attempts": 5,
-        "isp": "3xK Tech GmbH",
-        "asn": "AS200373 3xK Tech GmbH",
+        "isp": "as7029",
+        "asn": "AS6079 RCN",
         "ipapi_proxy": true,
         "ipapi_hosting": false,
-        "mbps": 6.84,
+        "mbps": 7.32,
         "speed_transport": "curl"
       }
     ]
