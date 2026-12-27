@@ -3,16 +3,16 @@
   "kept_client_id": "01a2b602-a6d0-109c-6962-a967773d2719",
   "kept": {
     "client_id": "01a2b602-a6d0-109c-6962-a967773d2719",
-    "exit_ip": "46.33.2.38",
-    "city": "Leesburg",
+    "exit_ip": "78.105.172.153",
+    "city": "Ashburn",
     "region": "Virginia",
     "isp": "RCN",
     "org": "AS6079 RCN",
-    "mbps": 8.2,
-    "latency_s": 0.95,
+    "mbps": 1.09,
+    "latency_s": 4.03,
     "soft_flags": [
       "ipapi_proxy"
     ],
-    "last_verified_at": "2026-12-27T05:40:04Z"
+    "last_verified_at": "2026-12-27T13:06:28Z"
   }
 }
