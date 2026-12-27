@@ -1,18 +1,18 @@
 {
   "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
-  "kept_client_id": "01a2af66-54a7-997d-3f84-96ace380251f",
+  "kept_client_id": "01a2b602-a6d0-109c-6962-a967773d2719",
   "kept": {
-    "client_id": "01a2af66-54a7-997d-3f84-96ace380251f",
-    "exit_ip": "109.175.182.132",
+    "client_id": "01a2b602-a6d0-109c-6962-a967773d2719",
+    "exit_ip": "46.33.2.38",
     "city": "Leesburg",
     "region": "Virginia",
-    "isp": "as7029",
+    "isp": "RCN",
     "org": "AS6079 RCN",
-    "mbps": 7.32,
-    "latency_s": 1.28,
+    "mbps": 8.2,
+    "latency_s": 0.95,
     "soft_flags": [
       "ipapi_proxy"
     ],
-    "last_verified_at": "2026-12-26T21:44:27Z"
+    "last_verified_at": "2026-12-27T05:40:04Z"
   }
 }
