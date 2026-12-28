@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-28T06:15:01Z",
+  "generated_at": "2026-12-28T16:38:47Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a2b602-a6d0-109c-6962-a967773d2719",
-    "exit_ip": "65.111.15.104",
-    "city": "Ashburn",
-    "region": "Virginia",
+    "exit_ip": "195.63.9.93",
+    "city": "Jersey City",
+    "region": "New Jersey",
     "isp": "3xK Tech GmbH",
     "org": "AS200373 3xK Tech GmbH",
-    "mbps": 8.28,
-    "latency_s": 1.25,
+    "mbps": 3.25,
+    "latency_s": 2.8,
     "soft_flags": [
       "ipapi_proxy"
     ],
-    "last_verified_at": "2026-12-28T06:15:01Z"
+    "last_verified_at": "2026-12-28T16:38:47Z"
   },
   "stats": {
     "draws": 0,
@@ -28,19 +28,19 @@
         "soft_flags": [
           "ipapi_proxy"
         ],
-        "latency_s": 1.25,
-        "exit_ip": "65.111.15.104",
+        "latency_s": 2.8,
+        "exit_ip": "195.63.9.93",
         "country": "US",
         "org": "AS200373 3xK Tech GmbH",
-        "city": "Ashburn",
-        "region": "Virginia",
+        "city": "Jersey City",
+        "region": "New Jersey",
         "transport": "curl",
         "attempts": 5,
         "isp": "3xK Tech GmbH",
         "asn": "AS200373 3xK Tech GmbH",
         "ipapi_proxy": true,
         "ipapi_hosting": false,
-        "mbps": 8.28,
+        "mbps": 3.25,
         "speed_transport": "curl"
       }
     ]
