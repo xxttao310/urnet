@@ -1,18 +1,16 @@
 {
   "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
-  "kept_client_id": "01a2b602-a6d0-109c-6962-a967773d2719",
+  "kept_client_id": "01a2c24d-86d4-9648-d5ff-8f2b7c19173a",
   "kept": {
-    "client_id": "01a2b602-a6d0-109c-6962-a967773d2719",
-    "exit_ip": "104.207.41.171",
-    "city": "Ashburn",
-    "region": "Virginia",
-    "isp": "3xK Tech GmbH",
-    "org": "AS200373 3xK Tech GmbH",
-    "mbps": 2.46,
-    "latency_s": 3.09,
-    "soft_flags": [
-      "ipapi_proxy"
-    ],
-    "last_verified_at": "2026-12-29T01:49:32Z"
+    "client_id": "01a2c24d-86d4-9648-d5ff-8f2b7c19173a",
+    "exit_ip": "137.155.22.217",
+    "city": "Independence",
+    "region": "Kansas",
+    "isp": "RCN",
+    "org": "AS6079 RCN",
+    "mbps": 7.11,
+    "latency_s": 1.15,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-29T14:57:18Z"
   }
 }
