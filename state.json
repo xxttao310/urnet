@@ -3,14 +3,14 @@
   "kept_client_id": "01a2c24d-86d4-9648-d5ff-8f2b7c19173a",
   "kept": {
     "client_id": "01a2c24d-86d4-9648-d5ff-8f2b7c19173a",
-    "exit_ip": "137.155.22.217",
-    "city": "Independence",
-    "region": "Kansas",
-    "isp": "RCN",
-    "org": "AS6079 RCN",
-    "mbps": 7.11,
-    "latency_s": 1.15,
+    "exit_ip": "66.117.134.173",
+    "city": "Seattle",
+    "region": "Washington",
+    "isp": "Atlas Networks Corporation",
+    "org": "AS21743 Atlas Networks Corporation",
+    "mbps": 7.1,
+    "latency_s": 0.9,
     "soft_flags": [],
-    "last_verified_at": "2026-12-29T14:57:18Z"
+    "last_verified_at": "2026-12-29T23:30:43Z"
   }
 }
