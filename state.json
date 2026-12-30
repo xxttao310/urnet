@@ -1,16 +1,18 @@
 {
   "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
-  "kept_client_id": "01a2c24d-86d4-9648-d5ff-8f2b7c19173a",
+  "kept_client_id": "01a2c593-a0b7-1ab4-5d26-bc81c964d2fb",
   "kept": {
-    "client_id": "01a2c24d-86d4-9648-d5ff-8f2b7c19173a",
-    "exit_ip": "66.117.134.173",
-    "city": "Seattle",
-    "region": "Washington",
-    "isp": "Atlas Networks Corporation",
-    "org": "AS21743 Atlas Networks Corporation",
-    "mbps": 7.1,
-    "latency_s": 0.9,
-    "soft_flags": [],
-    "last_verified_at": "2026-12-29T23:30:43Z"
+    "client_id": "01a2c593-a0b7-1ab4-5d26-bc81c964d2fb",
+    "exit_ip": "109.175.199.90",
+    "city": "Leesburg",
+    "region": "Virginia",
+    "isp": "as7029",
+    "org": "AS6079 RCN",
+    "mbps": 4.9,
+    "latency_s": 1.29,
+    "soft_flags": [
+      "ipapi_proxy"
+    ],
+    "last_verified_at": "2026-12-30T06:12:44Z"
   }
 }
