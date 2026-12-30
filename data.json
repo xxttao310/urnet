@@ -1,66 +1,40 @@
 {
-  "generated_at": "2026-12-30T14:13:24Z",
+  "generated_at": "2026-12-30T23:35:24Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a2c74b-b3c0-9cc2-1f43-6ce25a34667f",
-    "exit_ip": "5.151.128.193",
-    "city": "Leesburg",
+    "exit_ip": "65.111.15.245",
+    "city": "Ashburn",
     "region": "Virginia",
-    "isp": "RCN",
-    "org": "AS6079 RCN",
-    "mbps": 7.39,
-    "latency_s": 1.02,
-    "soft_flags": [
-      "ipapi_proxy"
-    ],
-    "last_verified_at": "2026-12-30T14:13:24Z"
+    "isp": "",
+    "org": "AS200373 3xK Tech GmbH",
+    "mbps": 18.46,
+    "latency_s": 1.24,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-30T23:35:24Z"
   },
   "stats": {
-    "draws": 1,
+    "draws": 0,
     "kicked": 0,
-    "kept_reused": false,
-    "outcome": "draw 1 passed",
+    "kept_reused": true,
+    "outcome": "kept node still passing",
     "verdicts": [
       {
         "label": "kept",
-        "ok": false,
-        "kick_reason": "ip-api proxy+hosting both flagged",
-        "soft_flags": [],
-        "latency_s": 1.36,
-        "exit_ip": "107.175.254.58",
-        "country": "US",
-        "org": "AS36352 HostPapa",
-        "city": "Santa Clara",
-        "region": "California",
-        "transport": "curl",
-        "attempts": 5,
-        "isp": "HostPapa",
-        "asn": "AS36352 HostPapa",
-        "ipapi_proxy": true,
-        "ipapi_hosting": true,
-        "mbps": 7.06,
-        "speed_transport": "curl"
-      },
-      {
-        "label": "draw 1",
         "ok": true,
         "kick_reason": "",
-        "soft_flags": [
-          "ipapi_proxy"
-        ],
-        "latency_s": 1.02,
-        "exit_ip": "5.151.128.193",
+        "soft_flags": [],
+        "latency_s": 1.24,
+        "exit_ip": "65.111.15.245",
         "country": "US",
-        "org": "AS6079 RCN",
-        "city": "Leesburg",
+        "org": "AS200373 3xK Tech GmbH",
+        "city": "Ashburn",
         "region": "Virginia",
         "transport": "curl",
         "attempts": 5,
-        "isp": "RCN",
-        "asn": "AS6079 RCN",
-        "ipapi_proxy": true,
-        "ipapi_hosting": false,
-        "mbps": 7.39,
+        "ipapi_proxy": null,
+        "ipapi_hosting": null,
+        "mbps": 18.46,
         "speed_transport": "curl"
       }
     ]
