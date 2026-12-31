@@ -1,3 +1,3 @@
-# URnetwork US residential — kept node (2026-12-31T06:10:12Z)
-# exit 198.23.154.163 Elk Grove Village Illinois — HostPapa — 10.26 Mbps
+# URnetwork US residential — kept node (2026-12-31T14:25:16Z)
+# exit 209.50.171.138 Ashburn Virginia — 3xK Tech GmbH — 13.01 Mbps
 # full proxy URLs: latest Actions artifact (login required)
