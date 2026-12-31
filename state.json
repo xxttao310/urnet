@@ -3,16 +3,14 @@
   "kept_client_id": "01a2c74b-b3c0-9cc2-1f43-6ce25a34667f",
   "kept": {
     "client_id": "01a2c74b-b3c0-9cc2-1f43-6ce25a34667f",
-    "exit_ip": "209.50.171.138",
-    "city": "Ashburn",
-    "region": "Virginia",
-    "isp": "3xK Tech GmbH",
-    "org": "AS200373 3xK Tech GmbH",
-    "mbps": 13.01,
-    "latency_s": 0.71,
-    "soft_flags": [
-      "ipapi_proxy"
-    ],
-    "last_verified_at": "2026-12-31T14:25:16Z"
+    "exit_ip": "23.139.188.163",
+    "city": "Minneapolis",
+    "region": "Minnesota",
+    "isp": "FiberPower LLC",
+    "org": "AS214483 FiberPower LLC",
+    "mbps": 2.1,
+    "latency_s": 2.46,
+    "soft_flags": [],
+    "last_verified_at": "2026-12-31T23:30:44Z"
   }
 }
