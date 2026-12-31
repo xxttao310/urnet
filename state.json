@@ -3,14 +3,16 @@
   "kept_client_id": "01a2c74b-b3c0-9cc2-1f43-6ce25a34667f",
   "kept": {
     "client_id": "01a2c74b-b3c0-9cc2-1f43-6ce25a34667f",
-    "exit_ip": "65.111.15.245",
-    "city": "Ashburn",
-    "region": "Virginia",
-    "isp": "",
-    "org": "AS200373 3xK Tech GmbH",
-    "mbps": 18.46,
-    "latency_s": 1.24,
-    "soft_flags": [],
-    "last_verified_at": "2026-12-30T23:35:24Z"
+    "exit_ip": "198.23.154.163",
+    "city": "Elk Grove Village",
+    "region": "Illinois",
+    "isp": "HostPapa",
+    "org": "AS36352 HostPapa",
+    "mbps": 10.26,
+    "latency_s": 0.86,
+    "soft_flags": [
+      "ipapi_hosting"
+    ],
+    "last_verified_at": "2026-12-31T06:10:12Z"
   }
 }
