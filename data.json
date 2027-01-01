@@ -1,19 +1,17 @@
 {
-  "generated_at": "2027-01-01T06:44:48Z",
+  "generated_at": "2027-01-01T19:47:27Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a2c74b-b3c0-9cc2-1f43-6ce25a34667f",
-    "exit_ip": "158.101.108.10",
-    "city": "Ashburn",
-    "region": "Virginia",
-    "isp": "Oracle Corporation",
-    "org": "AS31898 Oracle Corporation",
-    "mbps": 13.77,
-    "latency_s": 0.73,
-    "soft_flags": [
-      "ipapi_hosting"
-    ],
-    "last_verified_at": "2027-01-01T06:44:48Z"
+    "exit_ip": "50.34.49.74",
+    "city": "Everett",
+    "region": "Washington",
+    "isp": "",
+    "org": "AS20055 Wholesail networks LLC",
+    "mbps": 17.66,
+    "latency_s": 0.52,
+    "soft_flags": [],
+    "last_verified_at": "2027-01-01T19:47:27Z"
   },
   "stats": {
     "draws": 0,
@@ -25,22 +23,18 @@
         "label": "kept",
         "ok": true,
         "kick_reason": "",
-        "soft_flags": [
-          "ipapi_hosting"
-        ],
-        "latency_s": 0.73,
-        "exit_ip": "158.101.108.10",
+        "soft_flags": [],
+        "latency_s": 0.52,
+        "exit_ip": "50.34.49.74",
         "country": "US",
-        "org": "AS31898 Oracle Corporation",
-        "city": "Ashburn",
-        "region": "Virginia",
+        "org": "AS20055 Wholesail networks LLC",
+        "city": "Everett",
+        "region": "Washington",
         "transport": "curl",
         "attempts": 5,
-        "isp": "Oracle Corporation",
-        "asn": "AS31898 Oracle Corporation",
-        "ipapi_proxy": false,
-        "ipapi_hosting": true,
-        "mbps": 13.77,
+        "ipapi_proxy": null,
+        "ipapi_hosting": null,
+        "mbps": 17.66,
         "speed_transport": "curl"
       }
     ]

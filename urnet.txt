@@ -1,3 +1,3 @@
-# URnetwork US residential — kept node (2027-01-01T06:44:48Z)
-# exit 158.101.108.10 Ashburn Virginia — Oracle Corporation — 13.77 Mbps
+# URnetwork US residential — kept node (2027-01-01T19:47:27Z)
+# exit 50.34.49.74 Everett Washington —  — 17.66 Mbps
 # full proxy URLs: latest Actions artifact (login required)

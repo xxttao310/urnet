@@ -3,16 +3,14 @@
   "kept_client_id": "01a2c74b-b3c0-9cc2-1f43-6ce25a34667f",
   "kept": {
     "client_id": "01a2c74b-b3c0-9cc2-1f43-6ce25a34667f",
-    "exit_ip": "158.101.108.10",
-    "city": "Ashburn",
-    "region": "Virginia",
-    "isp": "Oracle Corporation",
-    "org": "AS31898 Oracle Corporation",
-    "mbps": 13.77,
-    "latency_s": 0.73,
-    "soft_flags": [
-      "ipapi_hosting"
-    ],
-    "last_verified_at": "2027-01-01T06:44:48Z"
+    "exit_ip": "50.34.49.74",
+    "city": "Everett",
+    "region": "Washington",
+    "isp": "",
+    "org": "AS20055 Wholesail networks LLC",
+    "mbps": 17.66,
+    "latency_s": 0.52,
+    "soft_flags": [],
+    "last_verified_at": "2027-01-01T19:47:27Z"
   }
 }
