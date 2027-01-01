@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-31T23:30:44Z",
+  "generated_at": "2027-01-01T06:44:48Z",
   "source": "urnetwork",
   "kept": {
     "client_id": "01a2c74b-b3c0-9cc2-1f43-6ce25a34667f",
-    "exit_ip": "23.139.188.163",
-    "city": "Minneapolis",
-    "region": "Minnesota",
-    "isp": "FiberPower LLC",
-    "org": "AS214483 FiberPower LLC",
-    "mbps": 2.1,
-    "latency_s": 2.46,
-    "soft_flags": [],
-    "last_verified_at": "2026-12-31T23:30:44Z"
+    "exit_ip": "158.101.108.10",
+    "city": "Ashburn",
+    "region": "Virginia",
+    "isp": "Oracle Corporation",
+    "org": "AS31898 Oracle Corporation",
+    "mbps": 13.77,
+    "latency_s": 0.73,
+    "soft_flags": [
+      "ipapi_hosting"
+    ],
+    "last_verified_at": "2027-01-01T06:44:48Z"
   },
   "stats": {
     "draws": 0,
@@ -23,20 +25,22 @@
         "label": "kept",
         "ok": true,
         "kick_reason": "",
-        "soft_flags": [],
-        "latency_s": 2.46,
-        "exit_ip": "23.139.188.163",
+        "soft_flags": [
+          "ipapi_hosting"
+        ],
+        "latency_s": 0.73,
+        "exit_ip": "158.101.108.10",
         "country": "US",
-        "org": "AS214483 FiberPower LLC",
-        "city": "Minneapolis",
-        "region": "Minnesota",
+        "org": "AS31898 Oracle Corporation",
+        "city": "Ashburn",
+        "region": "Virginia",
         "transport": "curl",
         "attempts": 5,
-        "isp": "FiberPower LLC",
-        "asn": "AS214483 FiberPower LLC",
+        "isp": "Oracle Corporation",
+        "asn": "AS31898 Oracle Corporation",
         "ipapi_proxy": false,
-        "ipapi_hosting": false,
-        "mbps": 2.1,
+        "ipapi_hosting": true,
+        "mbps": 13.77,
         "speed_transport": "curl"
       }
     ]
