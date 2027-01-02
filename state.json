@@ -1,16 +1,16 @@
 {
   "us_location_id": "018bab1d-60e8-27a7-3757-6b11fd7e747c",
-  "kept_client_id": "01a2c74b-b3c0-9cc2-1f43-6ce25a34667f",
+  "kept_client_id": "01a2d4fc-bd60-a281-c154-5fa229806cdb",
   "kept": {
-    "client_id": "01a2c74b-b3c0-9cc2-1f43-6ce25a34667f",
-    "exit_ip": "50.34.49.74",
-    "city": "Everett",
+    "client_id": "01a2d4fc-bd60-a281-c154-5fa229806cdb",
+    "exit_ip": "66.93.14.95",
+    "city": "Seattle",
     "region": "Washington",
-    "isp": "",
-    "org": "AS20055 Wholesail networks LLC",
-    "mbps": 17.66,
-    "latency_s": 0.52,
+    "isp": "Atlas Networks Corporation",
+    "org": "AS21743 Atlas Networks Corporation",
+    "mbps": 12.79,
+    "latency_s": 0.63,
     "soft_flags": [],
-    "last_verified_at": "2027-01-01T19:47:27Z"
+    "last_verified_at": "2027-01-02T06:01:50Z"
   }
 }
